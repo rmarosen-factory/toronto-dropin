@@ -56,7 +56,19 @@ EARLYON_BABY_MONTHS = 18
 EARLYON_MIN_CENTRES = 50   # fewer than this with readable hours means the file changed shape
 # Websites in the city's list that no longer belong to the agency (checked by hand), and the page to link instead.
 # esbgc.net was redirecting to a gambling site on 2026-11-19; the club's real site is esbgc.ca.
-WEBSITE_FIXES = {"esbgc.net": "https://esbgc.ca/how-we-help/earlyon-child-family-centres/"}
+WEBSITE_FIXES = {
+    "esbgc.net": "https://esbgc.ca/how-we-help/earlyon-child-family-centres/",
+    # the city's .html address is "not found"; the page now ends in .php
+    "braeburn.net": "https://braeburn.net/braeburn-earlyon-program-calendar.php",
+    # dpnchc.com is a parked domain
+    "dpnchc.com": "https://www.dpnchc.ca/earlyon-child-and-family-center",
+    # the city's page is "not found"
+    "schcontario.ca": "https://schcontario.ca/programs/community-support-services/early-on-child-family-centre/",
+    # the old domain no longer exists; the agency's calendar prints prdropin.ca
+    "parentresourcesdropin.ca": "https://prdropin.ca/",
+    # only works without "www"
+    "creatingtogetherparkdale.com": "https://creatingtogetherparkdale.com/",
+}
 WEEKDAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
 SHORT_DAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
 

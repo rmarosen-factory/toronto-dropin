@@ -5,17 +5,23 @@
    "agency": "SickKids Centre for Community Mental Health",
    "calendar_page": "https://sickkidscmh.ca/garry-hurvitz-cmh/prevention-and-early-intervention-services/earlyon-child-and-family-centre/",
    "source": "https://sickkidscmh.ca/wp-content/uploads/2026/11/EarlyONCalendar-Nov-Dec2026.pdf",
-   "read_on": "2026-11-19",
-   "from": "2026-11-01",
-   "to": "2026-12-20",
+   "read_on": "2026-12-07",
+   "from": "2026-12-01",
+   "to": "2026-12-31",
    "closed": [
-    "2026-11-09"
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
    ],
    "left_out": [
-    "Registered: School Readiness (born in 2023) Tue 9-11:30; Baby Time at Bathurst/Finch Wed 1-3; Pause, Breathe, Restore",
+    "Registered: School Readiness (born in 2023) Tue 9-11:30; Baby Time at Bathurst/Finch Wed 1-3; Pause, Breathe, Restore (November dates only)",
     "Virtual One-to-One Parent Support (Mon, Fri)",
     "Abrazos y conexion con tu bebe (Fri 1-3, birth to 12 months): the calendar does not say drop-in or registered",
-    "Dec 21-23 'special schedule 9 to 3:30' and the Dec 24-31 closure: the entry stops on Dec 20 so those days fall back to the city's hours"
+    "Caregiver Borrow a Book Trolley (Wed 10:30 a.m.): no end time or site, not a play session",
+    "Dec 22 Baby Time, Dec 23 School Readiness drop-in and Dec 23 Bathurst/Finch Family Fun: the calendar gives a 'special schedule 9 to 3:30' for Dec 21-23 without saying whether these run, so they are excepted on those dates"
    ],
    "centres": [
     {
@@ -28,6 +34,23 @@
         "Mon"
        ],
        "start": "11:00",
+       "end": "15:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-21"
+       ]
+      },
+      {
+       "title": "Family Fun (special holiday-week schedule)",
+       "dates": [
+        "2026-12-21",
+        "2026-12-22"
+       ],
+       "start": "09:00",
        "end": "15:30",
        "ages": [
         0,
@@ -46,7 +69,10 @@
         0,
         72
        ],
-       "age_label": "Ages 0–6"
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-22"
+       ]
       },
       {
        "title": "Family Fun (outdoors)",
@@ -59,7 +85,10 @@
         0,
         72
        ],
-       "age_label": "Ages 0–6"
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-22"
+       ]
       },
       {
        "title": "Baby Time",
@@ -72,7 +101,10 @@
         0,
         12
        ],
-       "age_label": "0–12 months"
+       "age_label": "0–12 months",
+       "except": [
+        "2026-12-22"
+       ]
       },
       {
        "title": "Family Fun",
@@ -98,7 +130,10 @@
         36,
         54
        ],
-       "age_label": "36–54 months"
+       "age_label": "36–54 months",
+       "except": [
+        "2026-12-23"
+       ]
       },
       {
        "title": "Little Movers",
@@ -155,7 +190,6 @@
       {
        "title": "Family Fun (indoors)",
        "dates": [
-        "2026-11-27",
         "2026-12-04",
         "2026-12-11",
         "2026-12-18"
@@ -171,7 +205,6 @@
       {
        "title": "Family Fun (outdoors)",
        "dates": [
-        "2026-11-27",
         "2026-12-04",
         "2026-12-11",
         "2026-12-18"
@@ -201,7 +234,10 @@
         0,
         48
        ],
-       "age_label": "0–48 months"
+       "age_label": "0–48 months",
+       "except": [
+        "2026-12-23"
+       ]
       }
      ]
     }
@@ -210,16 +246,30 @@
   {
    "agency": "Regent Park Community Health Centre",
    "calendar_page": "https://regentparkchc.org/program/earlyon-drop-in-centre/",
-   "source": "https://regentparkchc.org/wp-content/uploads/2026/11/NOV-2026-RPCHC-EarlyON-Program-Calendar.pdf",
-   "read_on": "2026-11-19",
-   "from": "2026-11-16",
-   "to": "2026-11-30",
-   "closed": [],
+   "source": "https://regentparkchc.org/wp-content/uploads/2026/12/DEC-2026-RPCHC-EarlyON-Program-Calendar.pdf",
+   "read_on": "2026-12-07",
+   "from": "2026-12-01",
+   "to": "2026-12-31",
+   "closed": [
+    "2026-12-15",
+    "2026-12-22",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+   ],
    "left_out": [
-    "Registration or referral only: School Readiness (SRP), Parents and Babies (up to six months, Tue), CCPT, CPNP, clinics",
-    "Family Resource Gym, Thu 9-11:30 at 402 Shuter St: the city lists that slot as registered, so unsure it is a drop-in",
-    "FRP at TPL (Tue 1-3, 269 Gerrard St E) and FRP Robertson House (Fri 9-12): not at a centre the app lists",
-    "Weeks of Nov 2 and Nov 9 were not read (already past on the day of reading)"
+    "Registration or referral only: School Readiness (SRP), Parents and Babies (up to six months, Tue), CCPT, CPNP, clinics, Reading Partnership for Black Parents",
+    "Family Resource Gym, Thu mornings at 402 Shuter St: the city lists that slot as registered, so unsure it is a drop-in; the two December calendars also disagree on its end time (11:30 vs 11) and on whether it runs Dec 24",
+    "Family Resource Gym on Wed Dec 23: the main calendar shows it, the drop-in calendar does not",
+    "FRP at TPL (Tue Dec 1 and 8, 1-3, 269 Gerrard St E): not at a centre the app lists",
+    "FRP Robertson House (Fri Dec 4, 11, 18, 9-12): the calendar gives no address and does not say it is open to the public",
+    "Mon Dec 14 walking trip to the Distillery District (11-3:30): not at a centre",
+    "Thu drop-in before 11:30 at 38 Regent and Wed Dec 23 after 1 pm at 38 Regent: shown on only one of the two calendars",
+    "Bengali Speaking Women's Group (Dec 16), ESL, Homework Club, Women's and Men's groups: adult or school-age programs at other addresses",
+    "Age tag on the Family Resource Gym: one calendar says ages 1-5, the other 0-6"
    ],
    "centres": [
     {
@@ -228,10 +278,9 @@
      "sessions": [
       {
        "title": "Family Resource Drop-in",
-       "days": [
-        "Mon",
-        "Fri",
-        "Sat"
+       "dates": [
+        "2026-12-07",
+        "2026-12-21"
        ],
        "start": "09:00",
        "end": "15:30",
@@ -243,8 +292,24 @@
       },
       {
        "title": "Family Resource Drop-in",
-       "days": [
-        "Wed"
+       "dates": [
+        "2026-12-14"
+       ],
+       "start": "09:00",
+       "end": "11:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Family Resource Drop-in",
+       "dates": [
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-16",
+        "2026-12-23"
        ],
        "start": "09:00",
        "end": "13:00",
@@ -256,8 +321,10 @@
       },
       {
        "title": "Family Resource Drop-in",
-       "days": [
-        "Thu"
+       "dates": [
+        "2026-12-03",
+        "2026-12-10",
+        "2026-12-17"
        ],
        "start": "11:30",
        "end": "15:30",
@@ -268,9 +335,54 @@
        "age_label": "Ages 0–6"
       },
       {
+       "title": "Family Resource Drop-in",
+       "dates": [
+        "2026-12-24"
+       ],
+       "start": "11:30",
+       "end": "14:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Family Resource Drop-in",
+       "dates": [
+        "2026-12-04",
+        "2026-12-11",
+        "2026-12-18"
+       ],
+       "start": "09:00",
+       "end": "15:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Family Resource Drop-in",
+       "dates": [
+        "2026-12-05",
+        "2026-12-12",
+        "2026-12-19"
+       ],
+       "start": "09:00",
+       "end": "15:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
        "title": "Infant Drop-In",
-       "days": [
-        "Fri"
+       "dates": [
+        "2026-12-04",
+        "2026-12-11",
+        "2026-12-18"
        ],
        "start": "13:00",
        "end": "15:30",
@@ -288,16 +400,13 @@
      "sessions": [
       {
        "title": "Family Resource Gym",
-       "days": [
-        "Wed"
+       "dates": [
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-16"
        ],
        "start": "13:00",
-       "end": "15:30",
-       "ages": [
-        12,
-        72
-       ],
-       "age_label": "Ages 1–5"
+       "end": "15:30"
       }
      ]
     },
@@ -305,7 +414,13 @@
      "loc_id": 13650,
      "name": "101 Spruce St",
      "sessions": [],
-     "why_empty": "The calendar shows only CCPT there, a registered training course for childcare providers, on the mornings the city lists as drop-in hours."
+     "why_empty": "The calendar shows only CCPT there (Wed Dec 2), a registered training course for childcare providers."
+    },
+    {
+     "loc_id": 14400,
+     "name": "Robertson House (291 Sherbourne St)",
+     "sessions": [],
+     "why_empty": "The calendar shows 'FRP Robertson House' Fridays 9-12 with no address and no word on whether it is an open drop-in; the city lists no hours for it."
     }
    ]
   },
@@ -313,7 +428,7 @@
    "agency": "Toronto District School Board",
    "calendar_page": "https://www.tdsb.on.ca/EarlyYears/Pre-School-Years/EarlyON-Child-and-Family-Centres",
    "source": "https://www.tdsb.on.ca/Portals/0/docs/EarlyONsites_Schedule%20Sept%202026%20with%20MC.pdf",
-   "read_on": "2026-11-19",
+   "read_on": "2026-12-07",
    "from": "2026-09-01",
    "to": "2026-12-18",
    "all_ages": true,
@@ -1652,19 +1767,22 @@
   {
    "agency": "Macaulay Centres for Children",
    "calendar_page": "https://macaulaycentres.org/community-programs/early-years/early-years-programs/",
-   "source": "https://macaulaycentres.org/wp-content/uploads/November-2026.pdf",
-   "read_on": "2026-11-19",
-   "from": "2026-11-01",
-   "to": "2026-11-30",
+   "source": "https://macaulaycentres.org/wp-content/uploads/December-2026-EarlyON.pdf",
+   "read_on": "2026-12-07",
+   "from": "2026-12-01",
+   "to": "2026-12-31",
    "closed": [
-    "2026-11-10"
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-28"
    ],
-   "how_read": "Five-page PDF grid. Sessions marked '*Pre-registration required*' are left out; the rest are what the calendar calls drop-in programs ('first come, first served'). The file name changes each month, so pick up the link from calendar_page.",
+   "how_read": "Six-page PDF grid. Sessions marked '*Pre-registration required*' are left out; the rest are what the calendar calls drop-in programs ('first come, first served'). The 2700 Dufferin and Jane St Hub grids give a date range per weekday (e.g. 'Monday Dec 7-21', 'Thursday Dec 3-31'); the outreach sites give an '(Ends: Dec ..)' date per program, so those are listed by date. The file name changes each month, so pick up the link from calendar_page (the page itself refuses plain automated fetches with a 403; the PDF downloads normally).",
    "left_out": [
-    "Pre-registration required: Make the connections (Toddler), Extra Support Group, Specialized Building Language, Cultural Tales and Tunes, Early Parenting (0-12 months), Supporting Young Families, Mental Health Wellness Series, Kindergarten Journey, Handle With Care, Parent Support Program, Art Therapy",
-    "Rockcliffe Middle School (Play & Learn Tue and Thu 9-12:30): in the agency's calendar but not in the city's list of centres, so the app has no place for it",
-    "Weston Library (city id 14659): not in the agency's calendar and the city lists no hours for it",
-    "Parent Advocacy Check-In ('community visit', no place given) and the virtual Triple P Baby"
+    "Pre-registration required: Make the connections (Toddler), Parent Support Group / Parent Support Program, Specialized Building Language (2700 Dufferin, Jane St Hub and Amesbury), Early Parenting (0-12 months), Extra Support Group, Supporting Young Families, Mental Health Wellness Series, Your Child's Kindergarten Journey, Handle With Care",
+    "Rockcliffe Middle School (Play & Learn Tue and Thu 9-12:30, ending Dec 15 and Dec 17): in the agency's calendar but not in the city's list of centres, so the app has no place for it",
+    "Barbara Frum Library and Annette Library after Dec 18: the library page gives weekdays with no date range or end date, while every other outreach site ends between Dec 14 and Dec 18 and the agency is closed Dec 25, 26 and 28. Whether the library sessions run on Dec 23, 24, 30 and 31 is unclear, so only the weeks up to Dec 18 are listed",
+    "Weston Library (city id 14659) and 2010 Eglinton (city id 14660, the head office): no programs in the agency's calendar and the city lists no hours for them",
+    "Parent Advocacy Check-In ('community visit', no place given, pre-registration per the program description) and the virtual Triple P Baby"
    ],
    "centres": [
     {
@@ -1677,25 +1795,31 @@
         "Mon"
        ],
        "start": "09:00",
-       "end": "14:00",
+       "end": "12:30",
        "ages": [
         12,
         30
        ],
-       "age_label": "1–2½ years"
+       "age_label": "1–2½ years",
+       "except": [
+        "2026-12-28"
+       ]
       },
       {
        "title": "Play & Learn",
        "days": [
         "Mon"
        ],
-       "start": "14:00",
+       "start": "12:30",
        "end": "18:30",
        "ages": [
         0,
         72
        ],
-       "age_label": "Ages 0–6"
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-28"
+       ]
       },
       {
        "title": "Baby & Me",
@@ -1726,7 +1850,22 @@
       {
        "title": "Play & Learn",
        "days": [
-        "Fri",
+        "Fri"
+       ],
+       "start": "09:00",
+       "end": "13:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-25"
+       ]
+      },
+      {
+       "title": "Play & Learn",
+       "days": [
         "Sat"
        ],
        "start": "09:00",
@@ -1735,7 +1874,10 @@
         0,
         72
        ],
-       "age_label": "Ages 0–6"
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-26"
+       ]
       }
      ]
     },
@@ -1743,6 +1885,22 @@
      "loc_id": 8860,
      "name": "Jane St Hub",
      "sessions": [
+      {
+       "title": "Play & Learn",
+       "days": [
+        "Mon"
+       ],
+       "start": "09:00",
+       "end": "13:00",
+       "ages": [
+        24,
+        72
+       ],
+       "age_label": "2–6 years",
+       "except": [
+        "2026-12-28"
+       ]
+      },
       {
        "title": "Play & Learn",
        "days": [
@@ -1777,9 +1935,13 @@
      "sessions": [
       {
        "title": "Play & Learn",
-       "days": [
-        "Thu",
-        "Fri"
+       "dates": [
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-17",
+        "2026-12-18"
        ],
        "start": "10:00",
        "end": "12:00",
@@ -1797,8 +1959,10 @@
      "sessions": [
       {
        "title": "Play & Learn",
-       "days": [
-        "Wed"
+       "dates": [
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-16"
        ],
        "start": "10:30",
        "end": "12:30",
@@ -1810,8 +1974,10 @@
       },
       {
        "title": "Play & Learn",
-       "days": [
-        "Thu"
+       "dates": [
+        "2026-12-03",
+        "2026-12-10",
+        "2026-12-17"
        ],
        "start": "14:00",
        "end": "16:00",
@@ -1830,11 +1996,13 @@
      "sessions": [
       {
        "title": "Play & Learn",
-       "days": [
-        "Wed"
+       "dates": [
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-16"
        ],
        "start": "09:30",
-       "end": "12:30"
+       "end": "12:00"
       }
      ]
     },
@@ -1844,8 +2012,10 @@
      "sessions": [
       {
        "title": "Play & Learn (Tagalog/English)",
-       "days": [
-        "Tue"
+       "dates": [
+        "2026-12-01",
+        "2026-12-08",
+        "2026-12-15"
        ],
        "start": "09:30",
        "end": "12:30",
@@ -1857,8 +2027,10 @@
       },
       {
        "title": "Move & Play",
-       "days": [
-        "Fri"
+       "dates": [
+        "2026-12-04",
+        "2026-12-11",
+        "2026-12-18"
        ],
        "start": "09:30",
        "end": "12:30"
@@ -1871,8 +2043,10 @@
      "sessions": [
       {
        "title": "Play & Learn (Spanish/English)",
-       "days": [
-        "Fri"
+       "dates": [
+        "2026-12-04",
+        "2026-12-11",
+        "2026-12-18"
        ],
        "start": "09:30",
        "end": "12:30",
@@ -1889,32 +2063,70 @@
      "name": "Joyce",
      "sessions": [
       {
-       "title": "Play & Learn",
-       "days": [
-        "Mon",
-        "Wed"
+       "title": "Play & Learn (Little Moments, Big Learning)",
+       "dates": [
+        "2026-12-07",
+        "2026-12-14"
        ],
-       "start": "09:30",
-       "end": "12:30"
+       "start": "09:00",
+       "end": "14:00"
+      },
+      {
+       "title": "Play & Learn (Little Moments, Big Learning)",
+       "dates": [
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-16"
+       ],
+       "start": "09:00",
+       "end": "14:00"
       }
      ]
+    },
+    {
+     "loc_id": 14659,
+     "name": "Weston Library",
+     "sessions": [],
+     "why_empty": "Not in the agency's December calendar; the city lists no hours for it either."
+    },
+    {
+     "loc_id": 14660,
+     "name": "2010 Eglinton",
+     "sessions": [],
+     "why_empty": "Listed on the calendar only as the head office address; no programs are shown there."
     }
    ]
   },
   {
    "agency": "College-Montrose Children's Place",
    "calendar_page": "https://cmcp.ca/program-calendar/",
-   "source": "https://cmcp.ca/program-calendar/ (one picture or PDF per site, November 2026)",
-   "read_on": "2026-11-19",
-   "from": "2026-11-01",
-   "to": "2026-11-30",
-   "closed": [],
-   "how_read": "One calendar per site, most of them pictures. CMCP's own sites name Infant and Toddler/Preschool drop-ins but give no ages for them, so those carry a label and no age limits. One-off events are left out.",
+   "source": "https://cmcp.ca/program-calendar/ (one picture or PDF per site, December 2026; Cecil still November)",
+   "read_on": "2026-12-07",
+   "from": "2026-12-01",
+   "to": "2026-12-31",
+   "closed": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+   ],
+   "how_read": "One calendar per site, most of them pictures. CMCP's own sites name Infant and Toddler/Preschool drop-ins but give no ages for them, so those carry a label and no age limits. One-off events are left out. CMCP's own three sites say all programs are closed from Dec 19 until early January; TCCSA closes from Dec 22 (its last days are Tue Dec 15 and Fri Dec 18); Waterfront shows 'Holiday closure' on every program day from Dec 14, so its sessions are listed by date. Cecil had no December calendar posted, so it keeps the city's hours.",
    "left_out": [
-    "One-off events (nurse visits, toilet learning, book reading, participants' meetings, library trip)",
-    "Gooch FRP days at 3735 Dundas St W (Tue-Thu 9-3): same room as the Lambton EarlyON but not headed EarlyON on the calendar",
+    "One-off events (public health nurse visits, winter celebrations and potlucks, St. Helen's 'Special Tuesdays' themes, TCCSA holiday celebration Dec 15 and 18): they fall inside the regular drop-in hours, which are kept",
+    "Gooch FRP days at 3735 Dundas St W (Tue-Thu 9-3, including the Dec 10 Winter Celebration): same room as the Lambton EarlyON but not headed EarlyON on the calendar",
+    "Parent Relief at Gooch (Tue/Wed 9:30-2:30): by appointment",
     "Circle and snack times; the short activity blocks at TCCSA (its hours match the city's and are kept as plain drop-in hours)",
-    "Wed Nov 25 afternoon at the Main Site and Mon Nov 23 afternoon at St. Helen's: the regular program is suspended around a participants' meeting"
+    "Daily activity themes at Waterfront",
+    "Cecil Community Centre (city id 13675): on 7 Dec the page still linked the November calendar, so it is not listed here and keeps the city's hours"
    ],
    "centres": [
     {
@@ -1956,10 +2168,7 @@
         "Wed"
        ],
        "start": "14:00",
-       "end": "18:00",
-       "except": [
-        "2026-11-25"
-       ]
+       "end": "18:00"
       },
       {
        "title": "Family Drop-in",
@@ -2003,10 +2212,7 @@
        "start": "13:00",
        "end": "15:00",
        "age_label": "Infants",
-       "babies": true,
-       "except": [
-        "2026-11-23"
-       ]
+       "babies": true
       },
       {
        "title": "Family Drop-in",
@@ -2045,22 +2251,6 @@
        ],
        "start": "09:00",
        "end": "17:30"
-      }
-     ]
-    },
-    {
-     "loc_id": 13675,
-     "name": "Cecil Community Centre",
-     "sessions": [
-      {
-       "title": "EarlyON drop-in hours",
-       "days": [
-        "Tue",
-        "Thu",
-        "Sat"
-       ],
-       "start": "10:00",
-       "end": "13:00"
       }
      ]
     },
@@ -2109,9 +2299,10 @@
      "sessions": [
       {
        "title": "Babies Drop In",
-       "days": [
-        "Mon",
-        "Wed"
+       "dates": [
+        "2026-12-02",
+        "2026-12-07",
+        "2026-12-09"
        ],
        "start": "13:00",
        "end": "15:00",
@@ -2124,8 +2315,9 @@
       },
       {
        "title": "Evening Drop In (Family Gym Night)",
-       "days": [
-        "Tue"
+       "dates": [
+        "2026-12-01",
+        "2026-12-08"
        ],
        "start": "17:00",
        "end": "18:00",
@@ -2137,8 +2329,9 @@
       },
       {
        "title": "Evening Drop In",
-       "days": [
-        "Wed"
+       "dates": [
+        "2026-12-02",
+        "2026-12-09"
        ],
        "start": "17:00",
        "end": "19:00",
@@ -2155,14 +2348,26 @@
   {
    "agency": "College-Montrose Children's Place (BGC St. Alban's Club)",
    "calendar_page": "https://www.stalbansclub.ca/earlyon",
-   "source": "https://www.stalbansclub.ca/earlyon (November and December 2026 PDFs)",
-   "read_on": "2026-11-19",
-   "from": "2026-11-01",
-   "to": "2026-12-20",
-   "closed": [],
-   "how_read": "Kept apart from the other College-Montrose sites because the club posts its own calendar, already out for December. The December calendar says closed Dec 21 to Jan 2; the entry stops on Dec 20.",
+   "source": "https://www.stalbansclub.ca/earlyon (December 2026 PDF)",
+   "read_on": "2026-12-07",
+   "from": "2026-12-01",
+   "to": "2026-12-31",
+   "closed": [
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+   ],
+   "how_read": "Kept apart from the other College-Montrose sites because the club posts its own calendar. The December calendar says closed Dec 21 to Jan 2, reopening Jan 4 2027; the last open day is Sat Dec 19. No January calendar is posted yet.",
    "left_out": [
-    "Daily themes (the two copies of the November calendar disagree on which day has which)"
+    "Daily themes and the public health nurse Q&As (Dec 2 and 14 at 10:30): they fall inside the regular hours, which are kept"
    ],
    "centres": [
     {
@@ -2194,22 +2399,22 @@
   {
    "agency": "Malvern Family Resource Centre",
    "calendar_page": "https://www.mfrc.org/childrens-program",
-   "source": "Fall 2026 EarlyON flyer (the 'Download Flyer' link under the EarlyON tab) and the public activity pages at https://app.amilia.com/store/en/mfrc/shop/programs",
-   "read_on": "2026-11-19",
-   "from": "2026-11-01",
+   "source": "Fall 2026 EarlyON flyer (the 'Download Flyer' link under the EarlyON tab; still the same September-December file on 7 Dec) and the public activity pages and December calendar at https://app.amilia.com/store/en/mfrc/shop/programs",
+   "read_on": "2026-12-07",
+   "from": "2026-12-01",
    "to": "2026-12-24",
    "closed": [
-    "2026-11-09",
     "2026-12-07",
     "2026-12-08",
     "2026-12-24"
    ],
    "note": "Sign up first for most programs here (free)",
-   "how_read": "One flyer for all sites, the same every week from September to December. The flyer is headed 'EarlyON Registered Programs' and says registration is required for all of them; only 'Where Friends Meet' is called a drop-in. The agency's catalogue offers each one as a free 'drop-in' to register for, so they are listed with the Reserve ahead tag rather than left out. Ages are not on the flyer: they are the wording on each activity's catalogue page, and sessions with no age wording carry none. Day, time and place agree between the two sources. The catalogue has no sessions on Dec 24, so that day is marked closed rather than left to the city's hours.",
+   "how_read": "One flyer for all sites, the same every week from September to December. The flyer is headed 'EarlyON Registered Programs' and says registration is required for all of them; only 'Where Friends Meet' is called a drop-in. The agency's catalogue offers each one as a free 'drop-in' to register for, so they are listed with the Reserve ahead tag rather than left out. Ages are not on the flyer: they are the wording on each activity's catalogue page, and sessions with no age wording carry none. Day, time and place agree between the two sources. The catalogue has no sessions on Dec 24, so that day is marked closed rather than left to the city's hours. Re-read on 7 Dec: the flyer file is byte-for-byte the same as in November and no winter flyer is posted. The flyer lists Dec 7 and Dec 8 as closed; the catalogue nevertheless offers the usual Monday sessions on Dec 7 and the 11:30 and 1 pm sessions on Dec 8 (it calls Dec 8 a Professional Development Day on one page). The flyer's closed list is followed.",
    "left_out": [
-    "Nature Detectives, Thu 9-11:30: the flyer says 1321 Neilson Road, the catalogue page says 90 Littles Road",
+    "Nature Detectives, Thu 9-11:30: the flyer says 1321 Neilson Road; the catalogue lists it under 1321 Neilson Rd but gives its location as 90 Littles Road (now scheduled to March 2027)",
     "For parents only: Growing Healthy Together Prenatal Program, Postnatal Workshop, Friday parenting workshops, Surrey Place appointments",
-    "Agnes Macphail P.S. (city id 12543): in the city's list but not on the flyer, the agency's site list or its catalogue, so it keeps the city's hours"
+    "Agnes Macphail P.S. (city id 12543): in the city's list but not on the flyer, the agency's site list or its catalogue, so it keeps the city's hours",
+    "Dec 7 (all day) and Dec 8 (11:30 and afternoon) sessions that the catalogue offers for sign-up: the flyer lists both days as closed, so they are not shown"
    ],
    "centres": [
     {
@@ -2260,8 +2465,6 @@
       {
        "title": "Science Wonderland",
        "dates": [
-        "2026-11-20",
-        "2026-11-27",
         "2026-12-04",
         "2026-12-18"
        ],
@@ -2400,8 +2603,6 @@
       {
        "title": "Baby Wonderland",
        "dates": [
-        "2026-11-20",
-        "2026-11-27",
         "2026-12-04",
         "2026-12-18"
        ],
@@ -2509,7 +2710,6 @@
       {
        "title": "Together Time",
        "dates": [
-        "2026-11-24",
         "2026-12-01",
         "2026-12-15"
        ],
@@ -2525,8 +2725,6 @@
       {
        "title": "Science Wonderland",
        "dates": [
-        "2026-11-19",
-        "2026-11-26",
         "2026-12-03",
         "2026-12-10"
        ],
@@ -2602,8 +2800,6 @@
       {
        "title": "Together Time",
        "dates": [
-        "2026-11-20",
-        "2026-11-27",
         "2026-12-04",
         "2026-12-18"
        ],
@@ -2625,8 +2821,6 @@
       {
        "title": "Letter Play and Learn",
        "dates": [
-        "2026-11-23",
-        "2026-11-30",
         "2026-12-14"
        ],
        "start": "13:00",
@@ -2640,29 +2834,39 @@
   {
    "agency": "East Scarborough Boys and Girls Club",
    "calendar_page": "https://esbgc.ca/how-we-help/earlyon-child-family-centres/",
-   "source": "https://esbgc.ca/wp-content/uploads/2026/11/WEBSITE-November-2026-Program-Calendar-for-All-Sites-1.pdf and the Calendar Descriptions PDF beside it",
-   "read_on": "2026-11-19",
-   "from": "2026-11-01",
-   "to": "2026-11-30",
+   "source": "https://esbgc.ca/wp-content/uploads/2026/12/WEBSITE-December-2026-Program-Calendar-for-All-Sites.pdf and the Calendar Descriptions PDF beside it (https://esbgc.ca/wp-content/uploads/2026/12/WEBSITE-December-2026-Calendar-Descriptions.pdf)",
+   "read_on": "2026-12-07",
+   "from": "2026-12-01",
+   "to": "2026-12-31",
    "closed": [
-    "2026-11-09"
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-28"
    ],
-   "how_read": "Monthly calendar, one page per day, plus a descriptions PDF that gives the ages. Whether a program needs sign-up is not on the calendar; it was taken from each program's page in the club's public catalogue. Most say to just drop in. All Mornelle programs and Galloway's Gym Time and Saturday Together Time are filed as drop-in there but also show an Enroll button, so they carry the Reserve ahead tag to be safe.",
+   "how_read": "Monthly calendar, one page per day, plus a descriptions PDF that gives the ages. Every session is listed by date because the second half of December is irregular (sites wind down from Dec 18, some programs move to another site). Whether a program needs sign-up is not on the calendar; the Reserve ahead tags are carried over from the November reading of the club's public catalogue (all Mornelle programs, Galloway's Gym Time and Saturday Together Time) and were not re-checked in December.",
    "left_out": [
-    "Registered: Circle of Friends (Galloway, Sat), Parent & Tot Yoga (Orchard Park), the Sleep Training workshop",
-    "Babies Morning Out at Mornelle: in the catalogue but not on the November calendar",
-    "Kids Club, parent consultations and public health Q&As (not sessions a family can come to on their own)"
+    "Registered: Circle of Friends (Galloway, Sat), Parent & Tot Yoga (Orchard Park, Thu 5:15), Caregivers Corner & Craft workshops (Galloway Dec 8, Orchard Park Dec 11)",
+    "Holiday Party at Orchard Park (Wed Dec 9, 9:30-11:30): marked ** on the calendar like the sign-up workshops, with no legend; sign-up status unclear, no ages given",
+    "Holiday Party at Corvette (Wed Dec 2, 10:00-11:00): already past, no ages given",
+    "Kids Club, parent consultations (virtual), Speech & Language Information Session (Dec 2) and Native Child & Family Services Visit (Dec 17): not sessions a family can come to on their own",
+    "Relocated days, shown only as 'Program relocated to ...' with no time or program name: Mornelle Fri Dec 18 (to Galloway), Mon Dec 21 and Tue Dec 29 (to Orchard Park); Galloway Tue Dec 29 and Wed Dec 30 (to Orchard Park). The host site's own sessions on those days are listed.",
+    "Babies Morning Out at Mornelle: not on the December calendar either"
    ],
    "centres": [
     {
      "loc_id": 6894,
      "name": "Corvette EarlyON",
+     "note": "No programs at Corvette from Dec 18 to the end of the month.",
      "sessions": [
       {
        "title": "Together Time",
-       "days": [
-        "Mon",
-        "Tue"
+       "dates": [
+        "2026-12-01",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-14",
+        "2026-12-15"
        ],
        "start": "09:00",
        "end": "12:00",
@@ -2674,8 +2878,10 @@
       },
       {
        "title": "Fine Motor Fun",
-       "days": [
-        "Wed"
+       "dates": [
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-16"
        ],
        "start": "09:00",
        "end": "15:30",
@@ -2687,8 +2893,10 @@
       },
       {
        "title": "Baby Music",
-       "days": [
-        "Thu"
+       "dates": [
+        "2026-12-03",
+        "2026-12-10",
+        "2026-12-17"
        ],
        "start": "10:00",
        "end": "12:00",
@@ -2700,8 +2908,10 @@
       },
       {
        "title": "Together Time",
-       "days": [
-        "Thu"
+       "dates": [
+        "2026-12-03",
+        "2026-12-10",
+        "2026-12-17"
        ],
        "start": "13:00",
        "end": "15:00",
@@ -2716,11 +2926,14 @@
     {
      "loc_id": 12518,
      "name": "Galloway EarlyON",
+     "note": "Last session at Galloway is Sat Dec 19. On Dec 29 and 30 its program moves to Orchard Park.",
      "sessions": [
       {
        "title": "Gym Time & Crafts",
-       "days": [
-        "Tue"
+       "dates": [
+        "2026-12-01",
+        "2026-12-08",
+        "2026-12-15"
        ],
        "start": "09:00",
        "end": "12:00",
@@ -2733,8 +2946,10 @@
       },
       {
        "title": "Gym Time & Parachute Play",
-       "days": [
-        "Wed"
+       "dates": [
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-16"
        ],
        "start": "09:00",
        "end": "12:00",
@@ -2747,8 +2962,9 @@
       },
       {
        "title": "Gym Time & Sensory Play",
-       "days": [
-        "Fri"
+       "dates": [
+        "2026-12-04",
+        "2026-12-11"
        ],
        "start": "09:00",
        "end": "12:00",
@@ -2760,9 +2976,24 @@
        "reserve": true
       },
       {
+       "title": "Holiday Celebration",
+       "dates": [
+        "2026-12-18"
+       ],
+       "start": "09:00",
+       "end": "12:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
        "title": "Together Time",
-       "days": [
-        "Sat"
+       "dates": [
+        "2026-12-05",
+        "2026-12-12",
+        "2026-12-19"
        ],
        "start": "09:30",
        "end": "11:30",
@@ -2775,8 +3006,10 @@
       },
       {
        "title": "Friends at Play",
-       "days": [
-        "Sat"
+       "dates": [
+        "2026-12-05",
+        "2026-12-12",
+        "2026-12-19"
        ],
        "start": "11:30",
        "end": "13:00",
@@ -2791,11 +3024,13 @@
     {
      "loc_id": 12496,
      "name": "Mornelle EarlyON",
+     "note": "Program moves to Galloway on Fri Dec 18 and to Orchard Park on Mon Dec 21 and Tue Dec 29.",
      "sessions": [
       {
        "title": "Together Time",
-       "days": [
-        "Mon"
+       "dates": [
+        "2026-12-07",
+        "2026-12-14"
        ],
        "start": "09:00",
        "end": "13:00",
@@ -2808,8 +3043,11 @@
       },
       {
        "title": "Creative Tots",
-       "days": [
-        "Tue"
+       "dates": [
+        "2026-12-01",
+        "2026-12-08",
+        "2026-12-15",
+        "2026-12-22"
        ],
        "start": "09:00",
        "end": "13:00",
@@ -2822,8 +3060,10 @@
       },
       {
        "title": "Together Time",
-       "days": [
-        "Thu"
+       "dates": [
+        "2026-12-03",
+        "2026-12-10",
+        "2026-12-17"
        ],
        "start": "09:00",
        "end": "13:00",
@@ -2835,9 +3075,24 @@
        "reserve": true
       },
       {
+       "title": "Together Time",
+       "dates": [
+        "2026-12-31"
+       ],
+       "start": "09:00",
+       "end": "12:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "reserve": true
+      },
+      {
        "title": "Rainbow Fun",
-       "days": [
-        "Fri"
+       "dates": [
+        "2026-12-04",
+        "2026-12-11"
        ],
        "start": "09:00",
        "end": "13:00",
@@ -2856,8 +3111,10 @@
      "sessions": [
       {
        "title": "Together Time",
-       "days": [
-        "Mon"
+       "dates": [
+        "2026-12-07",
+        "2026-12-14",
+        "2026-12-21"
        ],
        "start": "09:30",
        "end": "11:30",
@@ -2869,10 +3126,20 @@
       },
       {
        "title": "Friends at Play",
-       "days": [
-        "Mon",
-        "Tue",
-        "Wed"
+       "dates": [
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-29",
+        "2026-12-30"
        ],
        "start": "09:30",
        "end": "16:30",
@@ -2884,8 +3151,10 @@
       },
       {
        "title": "Friends at Play",
-       "days": [
-        "Thu"
+       "dates": [
+        "2026-12-03",
+        "2026-12-10",
+        "2026-12-17"
        ],
        "start": "09:30",
        "end": "19:30",
@@ -2898,20 +3167,10 @@
       {
        "title": "Friends at Play",
        "dates": [
-        "2026-11-27"
-       ],
-       "start": "09:30",
-       "end": "16:30",
-       "ages": [
-        0,
-        72
-       ],
-       "age_label": "Ages 0–6"
-      },
-      {
-       "title": "Friends at Play",
-       "dates": [
-        "2026-11-20"
+        "2026-12-04",
+        "2026-12-11",
+        "2026-12-18",
+        "2026-12-31"
        ],
        "start": "09:30",
        "end": "11:30",
@@ -2923,8 +3182,10 @@
       },
       {
        "title": "Baby Music",
-       "days": [
-        "Mon"
+       "dates": [
+        "2026-12-07",
+        "2026-12-14",
+        "2026-12-21"
        ],
        "start": "13:30",
        "end": "14:30",
@@ -2936,9 +3197,16 @@
       },
       {
        "title": "Play, Learn & Connect",
-       "days": [
-        "Tue",
-        "Wed"
+       "dates": [
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-08",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-29",
+        "2026-12-30"
        ],
        "start": "09:30",
        "end": "11:30",
@@ -2950,9 +3218,16 @@
       },
       {
        "title": "Play, Learn & Connect",
-       "days": [
-        "Tue",
-        "Wed"
+       "dates": [
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-08",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-29",
+        "2026-12-30"
        ],
        "start": "13:00",
        "end": "15:00",
@@ -2964,8 +3239,11 @@
       },
       {
        "title": "Gym Time",
-       "days": [
-        "Thu"
+       "dates": [
+        "2026-12-03",
+        "2026-12-10",
+        "2026-12-17",
+        "2026-12-31"
        ],
        "start": "09:30",
        "end": "11:30",
@@ -2978,8 +3256,21 @@
       {
        "title": "Rainbow Fun",
        "dates": [
-        "2026-11-19",
-        "2026-11-26"
+        "2026-12-03"
+       ],
+       "start": "13:00",
+       "end": "15:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Rainbow Fun",
+       "dates": [
+        "2026-12-10",
+        "2026-12-17"
        ],
        "start": "13:00",
        "end": "16:00",
@@ -2991,8 +3282,10 @@
       },
       {
        "title": "Babies at Play",
-       "days": [
-        "Fri"
+       "dates": [
+        "2026-12-04",
+        "2026-12-11",
+        "2026-12-18"
        ],
        "start": "09:30",
        "end": "11:30",
@@ -3009,14 +3302,17 @@
   {
    "agency": "East Scarborough Boys and Girls Club (library programs)",
    "calendar_page": "https://esbgc.ca/how-we-help/earlyon-child-family-centres/",
-   "source": "November 2026 Calendar Descriptions PDF on that page, which states each library program's run into December",
-   "read_on": "2026-11-19",
-   "from": "2026-11-01",
-   "to": "2026-12-24",
+   "source": "https://esbgc.ca/wp-content/uploads/2026/12/WEBSITE-December-2026-Program-Calendar-for-All-Sites.pdf (library sections on the Monday and Wednesday pages) and https://esbgc.ca/wp-content/uploads/2026/12/WEBSITE-December-2026-Calendar-Descriptions.pdf (page 11, library programs)",
+   "read_on": "2026-12-07",
+   "from": "2026-12-01",
+   "to": "2026-12-31",
    "closed": [
-    "2026-11-09"
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-28"
    ],
-   "how_read": "Kept apart from the club's own sites because the descriptions PDF gives these three programs' dates through mid-December (Port Union Mondays to Dec 14; Highland Creek and Guildwood Wednesdays to Dec 16). It says no registration is needed. 'to' runs past the last session so the city's generic hours do not reappear after each program's stated last date.",
+   "how_read": "Kept apart from the club's own sites. The December calendar lists the library programs day by day and the descriptions PDF gives their last dates (Port Union Mondays to Dec 14; Highland Creek and Guildwood Wednesdays to Dec 16) and says no registration is needed. The calendar shows no library programs after those dates; 'to' runs to the end of the calendar so the city's generic hours do not reappear after each program's last date.",
    "left_out": [],
    "centres": [
     {
@@ -3026,8 +3322,6 @@
       {
        "title": "Music & Movement",
        "dates": [
-        "2026-11-23",
-        "2026-11-30",
         "2026-12-07",
         "2026-12-14"
        ],
@@ -3048,7 +3342,6 @@
       {
        "title": "Music & Movement",
        "dates": [
-        "2026-11-25",
         "2026-12-02",
         "2026-12-09",
         "2026-12-16"
@@ -3070,7 +3363,6 @@
       {
        "title": "Babies in Playland",
        "dates": [
-        "2026-11-25",
         "2026-12-02",
         "2026-12-09",
         "2026-12-16"
@@ -3084,6 +3376,5796 @@
        "age_label": "0–18 months"
       }
      ]
+    }
+   ]
+  },
+  {
+   "agency": "Jane/finch Community and Family Centre",
+   "calendar_page": "https://www.janefinchcentre.org/earlyon",
+   "source": "https://www.janefinchcentre.org/s/December-2026-Calendar.pdf",
+   "read_on": "2026-12-07",
+   "from": "2026-12-01",
+   "to": "2026-12-18",
+   "closed": [],
+   "left_out": [
+    "Baby and Me (0-1 years, with SickKids CCMH), Wed 1:30-3:30 PM at Jane Finch Mall: register by phone.",
+    "Toronto Reading Partnership Program (4-6 yrs), Sat 10:30 AM-12:30 PM at Jane Finch Mall, to Dec 12: pre-registration required.",
+    "Infant Hearing Clinic (Surrey Place): by registration.",
+    "Family Circle Time @ Jane Sheppard Library and Family Drop In @ York Woods Library: described on page 3 but no day or time given.",
+    "Baby Rhyme Time (0-2 yrs), Parent-Child Mother Goose, Jane and Finch Prenatal Program: described on page 3 only, no day, time or place.",
+    "Everything after Fri 18 Dec: the calendar gives no holiday closure dates (says to call)."
+   ],
+   "centres": [
+    {
+     "loc_id": 12544,
+     "name": "Jane Finch Mall (Mainsite), 1911 Finch Ave W",
+     "sessions": [
+      {
+       "title": "Music & Movement Drop In",
+       "days": [
+        "Mon"
+       ],
+       "start": "09:00",
+       "end": "12:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Drop In",
+       "days": [
+        "Mon"
+       ],
+       "start": "13:00",
+       "end": "16:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Drop In",
+       "days": [
+        "Tue"
+       ],
+       "start": "09:00",
+       "end": "12:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Drop In",
+       "days": [
+        "Tue"
+       ],
+       "start": "13:00",
+       "end": "16:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Sensory Lab Drop In",
+       "days": [
+        "Wed"
+       ],
+       "start": "11:00",
+       "end": "13:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Food for Thought",
+       "days": [
+        "Wed"
+       ],
+       "start": "16:00",
+       "end": "18:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Drop In",
+       "days": [
+        "Thu"
+       ],
+       "start": "09:00",
+       "end": "12:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Baby Drop In",
+       "days": [
+        "Thu"
+       ],
+       "start": "13:00",
+       "end": "16:00",
+       "ages": [
+        0,
+        18
+       ],
+       "age_label": "0–1.5 years"
+      },
+      {
+       "title": "Gross Motor",
+       "days": [
+        "Fri"
+       ],
+       "start": "09:00",
+       "end": "12:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Gross Motor",
+       "days": [
+        "Fri"
+       ],
+       "start": "13:00",
+       "end": "16:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      }
+     ]
+    },
+    {
+     "loc_id": 14511,
+     "name": "Carmine Stefano Community Centre, 3100 Weston Rd",
+     "sessions": [
+      {
+       "title": "Family Drop In",
+       "days": [
+        "Mon"
+       ],
+       "start": "09:15",
+       "end": "15:15",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Family Drop In",
+       "days": [
+        "Tue"
+       ],
+       "start": "09:15",
+       "end": "15:15",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Family Drop In",
+       "days": [
+        "Wed"
+       ],
+       "start": "11:00",
+       "end": "14:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Pizza Party with Little Builders",
+       "days": [
+        "Wed"
+       ],
+       "start": "15:00",
+       "end": "18:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Family Drop In",
+       "days": [
+        "Thu"
+       ],
+       "start": "09:15",
+       "end": "15:15",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Family Drop In",
+       "days": [
+        "Fri"
+       ],
+       "start": "09:15",
+       "end": "15:15",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Family Drop In",
+       "dates": [
+        "2026-12-05",
+        "2026-12-12"
+       ],
+       "start": "09:00",
+       "end": "12:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Family Drop In",
+       "dates": [
+        "2026-12-05",
+        "2026-12-12"
+       ],
+       "start": "13:00",
+       "end": "16:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      }
+     ]
+    },
+    {
+     "loc_id": 14512,
+     "name": "Jane Sheppard Library",
+     "sessions": [],
+     "why_empty": "Calendar describes 'Family Circle Time (0-6yrs) @ Jane Sheppard Library' but gives no day or time."
+    },
+    {
+     "loc_id": 14489,
+     "name": "York Woods Library",
+     "sessions": [],
+     "why_empty": "Calendar describes 'Family Drop In (0-6yrs) @ York Woods Library' but gives no day or time."
+    },
+    {
+     "loc_id": 14513,
+     "name": "Black Creek Library",
+     "sessions": [],
+     "why_empty": "Not mentioned anywhere in the December calendar."
+    }
+   ]
+  },
+  {
+   "agency": "Braeburn Neighbourhood Place Incorporated",
+   "calendar_page": "https://braeburn.net/braeburn-earlyon-program-calendar.php",
+   "source": "https://braeburn.net/braeburn-earlyon-program-calendar.php",
+   "read_on": "2026-12-07",
+   "from": "2026-12-01",
+   "to": "2026-12-31",
+   "closed": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-28"
+   ],
+   "left_out": [
+    "Make the Connection (birth to 3 years, Thu 10:30-12:00): online on Zoom, and switched off (hidden) in the page",
+    "Any Zoom-streamed programs mentioned on the agency's EarlyON page: virtual"
+   ],
+   "centres": [
+    {
+     "loc_id": 12560,
+     "name": "Early Learning Centre, 75 Tandridge Cres (2nd floor)",
+     "sessions": [
+      {
+       "title": "Little Chefs Breakfast Edition",
+       "days": [
+        "Mon"
+       ],
+       "start": "08:45",
+       "end": "12:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-28"
+       ]
+      },
+      {
+       "title": "Messy Hands",
+       "days": [
+        "Tue"
+       ],
+       "start": "08:45",
+       "end": "12:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Family Playtime",
+       "days": [
+        "Tue"
+       ],
+       "start": "13:00",
+       "end": "16:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Play & Explore with S.T.E.A.M",
+       "days": [
+        "Wed"
+       ],
+       "start": "08:45",
+       "end": "12:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Glow in the Dark Sensory Play",
+       "days": [
+        "Wed"
+       ],
+       "start": "13:00",
+       "end": "16:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Bright Thinkers",
+       "days": [
+        "Thu"
+       ],
+       "start": "08:45",
+       "end": "12:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-24"
+       ]
+      },
+      {
+       "title": "Creative Playtime",
+       "days": [
+        "Thu"
+       ],
+       "start": "13:00",
+       "end": "16:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-24",
+        "2026-12-31"
+       ]
+      },
+      {
+       "title": "Learning & Growing Together for Black Families",
+       "days": [
+        "Fri"
+       ],
+       "start": "08:45",
+       "end": "12:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-25"
+       ]
+      },
+      {
+       "title": "Science Saturdays",
+       "days": [
+        "Sat"
+       ],
+       "start": "12:30",
+       "end": "15:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-26"
+       ]
+      }
+     ]
+    },
+    {
+     "loc_id": 12534,
+     "name": "15 Tandridge Cres (Green Building P4)",
+     "sessions": [
+      {
+       "title": "Family Fun Fridays",
+       "days": [
+        "Fri"
+       ],
+       "start": "08:45",
+       "end": "12:15",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-25"
+       ]
+      }
+     ]
+    },
+    {
+     "loc_id": 13880,
+     "name": "The Salvation Army, 2152 Kipling Ave (back door)",
+     "sessions": [
+      {
+       "title": "Play and Explore",
+       "days": [
+        "Mon"
+       ],
+       "start": "09:00",
+       "end": "11:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-28"
+       ]
+      },
+      {
+       "title": "Gym Time",
+       "days": [
+        "Mon"
+       ],
+       "start": "10:30",
+       "end": "12:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-28"
+       ]
+      },
+      {
+       "title": "Gym Time",
+       "days": [
+        "Mon"
+       ],
+       "start": "13:00",
+       "end": "14:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-28"
+       ]
+      },
+      {
+       "title": "Discovering Animals",
+       "days": [
+        "Mon"
+       ],
+       "start": "14:00",
+       "end": "16:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-28"
+       ]
+      },
+      {
+       "title": "Tiny Toes Playgroup (older siblings welcome)",
+       "days": [
+        "Tue"
+       ],
+       "start": "08:45",
+       "end": "11:00",
+       "ages": [
+        0,
+        30
+       ],
+       "age_label": "Birth–2.5 years"
+      },
+      {
+       "title": "Gym Time",
+       "days": [
+        "Tue"
+       ],
+       "start": "10:30",
+       "end": "12:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Gym Time",
+       "dates": [
+        "2026-12-01",
+        "2026-12-08",
+        "2026-12-15"
+       ],
+       "start": "14:30",
+       "end": "15:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Gym Time",
+       "dates": [
+        "2026-12-22",
+        "2026-12-29"
+       ],
+       "start": "13:00",
+       "end": "14:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Rhythm & Roots for Black Children & Families",
+       "dates": [
+        "2026-12-01",
+        "2026-12-08"
+       ],
+       "start": "13:00",
+       "end": "14:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Play & Learn",
+       "dates": [
+        "2026-12-22",
+        "2026-12-29"
+       ],
+       "start": "14:00",
+       "end": "15:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Play and Learn with Math (pizza snack, spaces limited)",
+       "days": [
+        "Tue"
+       ],
+       "start": "16:00",
+       "end": "18:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Play & Explore with S.T.E.A.M.",
+       "days": [
+        "Wed"
+       ],
+       "start": "08:45",
+       "end": "11:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Gym Time",
+       "days": [
+        "Wed"
+       ],
+       "start": "10:30",
+       "end": "12:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Gym Time",
+       "days": [
+        "Wed"
+       ],
+       "start": "13:00",
+       "end": "14:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Little Chefs",
+       "days": [
+        "Wed"
+       ],
+       "start": "14:00",
+       "end": "15:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Family Gym Time",
+       "days": [
+        "Wed"
+       ],
+       "start": "16:00",
+       "end": "18:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Learning & Growing Together for Black Families",
+       "days": [
+        "Wed"
+       ],
+       "start": "15:00",
+       "end": "18:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Play and Learn",
+       "days": [
+        "Thu"
+       ],
+       "start": "08:45",
+       "end": "11:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-24"
+       ]
+      },
+      {
+       "title": "Gym Time",
+       "days": [
+        "Thu"
+       ],
+       "start": "10:30",
+       "end": "12:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-24"
+       ]
+      },
+      {
+       "title": "Gym Time",
+       "days": [
+        "Thu"
+       ],
+       "start": "13:00",
+       "end": "14:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-24",
+        "2026-12-31"
+       ]
+      },
+      {
+       "title": "Family Playtime",
+       "days": [
+        "Thu"
+       ],
+       "start": "14:00",
+       "end": "16:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-24",
+        "2026-12-31"
+       ]
+      },
+      {
+       "title": "Creative Playtime",
+       "days": [
+        "Fri"
+       ],
+       "start": "08:45",
+       "end": "11:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-25"
+       ]
+      },
+      {
+       "title": "Gym Time",
+       "days": [
+        "Fri"
+       ],
+       "start": "10:30",
+       "end": "12:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-25"
+       ]
+      },
+      {
+       "title": "Gym Time",
+       "days": [
+        "Fri"
+       ],
+       "start": "13:00",
+       "end": "14:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-25"
+       ]
+      },
+      {
+       "title": "Show & Share",
+       "days": [
+        "Fri"
+       ],
+       "start": "14:00",
+       "end": "16:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-25"
+       ]
+      }
+     ]
+    },
+    {
+     "loc_id": 13694,
+     "name": "Albion Public Library, 1515 Albion Rd",
+     "sessions": [
+      {
+       "title": "Story and Craft Time",
+       "days": [
+        "Thu"
+       ],
+       "start": "15:30",
+       "end": "17:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-24",
+        "2026-12-31"
+       ]
+      }
+     ]
+    },
+    {
+     "loc_id": 14267,
+     "name": "Northern Elms Library, 123-B Rexdale Blvd",
+     "sessions": [
+      {
+       "title": "Story, Craft & Playtime",
+       "days": [
+        "Sat"
+       ],
+       "start": "10:00",
+       "end": "12:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-26"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "agency": "Davenport-perth Neighbourhood Chc",
+   "calendar_page": "https://www.dpnchc.ca/earlyon-child-and-family-center",
+   "source": "https://www.dpnchc.ca/_files/ugd/3d6750_94d88b8ac79e4b06aa9d5005534da124.pdf",
+   "read_on": "2026-12-07",
+   "from": "2026-12-01",
+   "to": "2026-12-31",
+   "closed": [
+    "2026-12-25",
+    "2026-12-28"
+   ],
+   "left_out": [
+    "Nobody's Perfect parenting program in Spanish (Mon 4:30-6:30, main site): pre-registered and full",
+    "Healthy Beginnings prenatal program at The Stop, 1884 Davenport Rd (Wed 10-1): pre-registered / by appointment",
+    "Walk-in Child Development and Parenting Support (Tue and Thu 1:30-3:00, main site, 0 to 6 years): one-on-one consultation with staff, listed under the pre-registered/workshops heading though no appointment is needed; not a play drop-in",
+    "Holiday Party: mentioned with no date, time or place",
+    "One to One Parent Support and language-specific support: by contact/phone"
+   ],
+   "centres": [
+    {
+     "loc_id": 12565,
+     "name": "Main site, 1900 Davenport Rd",
+     "note": "Dec 21–31: Family Fun Time only, 9:30 to 12:00.",
+     "sessions": [
+      {
+       "title": "Family Fun Time",
+       "dates": [
+        "2026-12-07",
+        "2026-12-14"
+       ],
+       "start": "09:30",
+       "end": "13:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Family Fun Time",
+       "dates": [
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
+       ],
+       "start": "09:30",
+       "end": "15:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Family Fun Time (holiday hours)",
+       "dates": [
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31"
+       ],
+       "start": "09:30",
+       "end": "12:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Baby Circle Time",
+       "dates": [
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-16"
+       ],
+       "start": "11:30",
+       "end": "13:00",
+       "ages": [
+        0,
+        12
+       ],
+       "age_label": "0–12 months"
+      },
+      {
+       "title": "Go-Go Babies",
+       "dates": [
+        "2026-12-04",
+        "2026-12-11"
+       ],
+       "start": "10:30",
+       "end": "12:00",
+       "ages": [
+        0,
+        12
+       ],
+       "age_label": "0–12 months"
+      },
+      {
+       "title": "Indoor Active Play",
+       "dates": [
+        "2026-12-05",
+        "2026-12-12",
+        "2026-12-19"
+       ],
+       "start": "09:30",
+       "end": "11:30",
+       "ages": [
+        12,
+        72
+       ],
+       "age_label": "1–5 years"
+      }
+     ]
+    },
+    {
+     "loc_id": 13355,
+     "name": "Pauline P.S., 100 Pauline Ave",
+     "note": "Closed Dec 18 – Jan 1. Use South Playground Door B1.",
+     "sessions": [
+      {
+       "title": "Family Fun Time",
+       "dates": [
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-16",
+        "2026-12-17"
+       ],
+       "start": "09:30",
+       "end": "12:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Baby Lap Time",
+       "dates": [
+        "2026-12-01",
+        "2026-12-08",
+        "2026-12-15"
+       ],
+       "start": "10:00",
+       "end": "12:00",
+       "ages": [
+        0,
+        12
+       ],
+       "age_label": "0–12 months"
+      }
+     ]
+    },
+    {
+     "loc_id": 13643,
+     "name": "Wallace Emerson Community Centre",
+     "address": "1290 Dufferin St",
+     "note": "Closed Dec 21 – Jan 1.",
+     "sessions": [
+      {
+       "title": "Indoor Active Play",
+       "dates": [
+        "2026-12-01",
+        "2026-12-03",
+        "2026-12-08",
+        "2026-12-10",
+        "2026-12-15",
+        "2026-12-17"
+       ],
+       "start": "09:30",
+       "end": "11:30",
+       "ages": [
+        12,
+        72
+       ],
+       "age_label": "1–5 years"
+      }
+     ]
+    },
+    {
+     "loc_id": 13644,
+     "name": "Dufferin/St. Clair Library, 1625 Dufferin St",
+     "note": "Closed Dec 21 – Jan 1.",
+     "sessions": [
+      {
+       "title": "Baby Lap Time",
+       "dates": [
+        "2026-12-07",
+        "2026-12-14"
+       ],
+       "start": "10:30",
+       "end": "12:00",
+       "ages": [
+        0,
+        12
+       ],
+       "age_label": "0–12 months"
+      },
+      {
+       "title": "Family Fun Time",
+       "dates": [
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-16"
+       ],
+       "start": "10:30",
+       "end": "12:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      }
+     ]
+    },
+    {
+     "loc_id": 12423,
+     "name": "Healthy Beginnings at The Stop, 1884 Davenport Rd",
+     "sessions": [],
+     "why_empty": "The only program the calendar shows here is Healthy Beginnings, a pre-registered prenatal program (Wed 10:00-1:00), not a drop-in."
+    }
+   ]
+  },
+  {
+   "agency": "West Scarborough Neighbourhood Community Centre",
+   "calendar_page": "https://www.wsncc.org/earlyon",
+   "source": "https://www.wsncc.org/earlyon (five December 2026 PDFs on irp.cdn-website.com/56ef0526/files/uploaded/: WS_+December+2026.pdf, SSW_+December+2026.pdf, Bridlewood_December+2026.pdf, CICS_December+2026.pdf, Warden+Woods+_December+2026.pdf)",
+   "read_on": "2026-12-07",
+   "from": "2026-12-01",
+   "to": "2026-12-31",
+   "closed": [
+    "2026-12-25",
+    "2026-12-26"
+   ],
+   "left_out": [
+    "Pre-registration (*) at West Scarborough: Meeting the Milestones (18m-4yrs) Thu 1:00-2:30; Baby Holiday Party Fri Dec 11; Holiday Party Tue Dec 15 11-2",
+    "Pre-registration (*) at Scarborough Southwest: Holiday Party Thu Dec 3 11-2. Also not play sessions: Settlement Services Dec 8 (no time given), Public Health Nurse Dec 15 10:00-11:30",
+    "Bridlewood: *Christmas Party Fri Dec 18 9-1 (sign-up); Toronto Public Health Q&A Dec 18 9:30-11; Preschool Time (born in 2023) Thu Dec 3 and 10 1-4, because page 2 says 'Please see staff to register'",
+    "Pre-registration (*) at CICS: Baby & Me Time Tue 1:45-3:15; Little Elves Magic Workshop Thu 1:45-3:15; Music Circle Fri 10-11:30; Tots Corner Christmas Party Wed Dec 16 (pre-registration required)",
+    "Warden Woods: Night Of Lights community holiday event Thu Dec 17 5-8 pm (not an EarlyON drop-in; Family Time that morning unclear, so Dec 17 is excepted); Dec 31 excepted because the cell has no date number; Toronto Public Health Nurse Q&A Dec 8 11-12; the daily themes (Cooking, Sensory Exploration, Physical Play 11-12, Preschool Readiness, Easy Independent Activities) are folded into Family Time",
+    "Consultations by appointment and the Bridlewood WeChat group (online)"
+   ],
+   "centres": [
+    {
+     "loc_id": 6275,
+     "name": "West Scarborough EarlyON, 313 Pharmacy Ave",
+     "sessions": [
+      {
+       "title": "Together Time",
+       "dates": [
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31"
+       ],
+       "start": "09:00",
+       "end": "15:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Together Time",
+       "dates": [
+        "2026-12-03",
+        "2026-12-07",
+        "2026-12-10",
+        "2026-12-14",
+        "2026-12-17"
+       ],
+       "start": "09:00",
+       "end": "12:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Together Time (in the gym)",
+       "dates": [
+        "2026-12-04"
+       ],
+       "start": "09:00",
+       "end": "13:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Together Time (in the gym)",
+       "dates": [
+        "2026-12-18"
+       ],
+       "start": "09:00",
+       "end": "14:45",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Baby Time",
+       "dates": [
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-16"
+       ],
+       "start": "10:00",
+       "end": "12:00",
+       "ages": [
+        0,
+        18
+       ],
+       "age_label": "0–18 months"
+      },
+      {
+       "title": "Kids in the Kitchen",
+       "dates": [
+        "2026-12-07",
+        "2026-12-14"
+       ],
+       "start": "13:00",
+       "end": "15:00",
+       "age_label": "Born in 2023"
+      },
+      {
+       "title": "EarlyON Swim",
+       "dates": [
+        "2026-12-01",
+        "2026-12-03",
+        "2026-12-08",
+        "2026-12-10",
+        "2026-12-15",
+        "2026-12-17"
+       ],
+       "start": "11:00",
+       "end": "11:45",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "EarlyON Swim",
+       "dates": [
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-16"
+       ],
+       "start": "12:15",
+       "end": "13:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "EarlyON Swim",
+       "dates": [
+        "2026-12-07",
+        "2026-12-14"
+       ],
+       "start": "15:00",
+       "end": "16:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      }
+     ]
+    },
+    {
+     "loc_id": 12554,
+     "name": "Scarborough Southwest EarlyON, 2425 Eglinton Ave E, Unit 206",
+     "sessions": [
+      {
+       "title": "Together Time",
+       "dates": [
+        "2026-12-02",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-09",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-16",
+        "2026-12-18"
+       ],
+       "start": "09:00",
+       "end": "16:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Together Time",
+       "dates": [
+        "2026-12-01",
+        "2026-12-03",
+        "2026-12-08",
+        "2026-12-10",
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31"
+       ],
+       "start": "09:00",
+       "end": "12:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Together Time",
+       "dates": [
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31"
+       ],
+       "start": "13:00",
+       "end": "16:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Together Time",
+       "dates": [
+        "2026-12-05",
+        "2026-12-12",
+        "2026-12-19"
+       ],
+       "start": "09:30",
+       "end": "12:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Preschool Time",
+       "dates": [
+        "2026-12-01",
+        "2026-12-08",
+        "2026-12-15"
+       ],
+       "start": "13:00",
+       "end": "16:00",
+       "age_label": "Born in 2023"
+      },
+      {
+       "title": "Infant Time",
+       "dates": [
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-16"
+       ],
+       "start": "10:00",
+       "end": "12:00",
+       "ages": [
+        0,
+        12
+       ],
+       "age_label": "0–12 months"
+      },
+      {
+       "title": "Fun with Toddlers",
+       "dates": [
+        "2026-12-10",
+        "2026-12-17"
+       ],
+       "start": "09:00",
+       "end": "12:00",
+       "ages": [
+        18,
+        30
+       ],
+       "age_label": "18 months–2.5 years"
+      },
+      {
+       "title": "Open Door",
+       "dates": [
+        "2026-12-10",
+        "2026-12-17"
+       ],
+       "start": "13:00",
+       "end": "16:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      }
+     ]
+    },
+    {
+     "loc_id": 14263,
+     "name": "Bridlewood EarlyON, 3410 Sheppard Ave E, Suite 304",
+     "sessions": [
+      {
+       "title": "Baby Time",
+       "dates": [
+        "2026-12-01",
+        "2026-12-08",
+        "2026-12-15",
+        "2026-12-29"
+       ],
+       "start": "09:00",
+       "end": "12:00",
+       "ages": [
+        0,
+        18
+       ],
+       "age_label": "0–18 months"
+      },
+      {
+       "title": "Together Time",
+       "dates": [
+        "2026-12-01",
+        "2026-12-08",
+        "2026-12-15",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31"
+       ],
+       "start": "13:00",
+       "end": "16:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Together Time",
+       "dates": [
+        "2026-12-02",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-09",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-16"
+       ],
+       "start": "09:00",
+       "end": "16:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Together Time",
+       "dates": [
+        "2026-12-03",
+        "2026-12-10",
+        "2026-12-17",
+        "2026-12-30",
+        "2026-12-31"
+       ],
+       "start": "09:00",
+       "end": "12:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Fun Friday",
+       "dates": [
+        "2026-12-04",
+        "2026-12-11"
+       ],
+       "start": "13:00",
+       "end": "16:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Together Time",
+       "dates": [
+        "2026-12-05"
+       ],
+       "start": "09:30",
+       "end": "12:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Together Time",
+       "dates": [
+        "2026-12-12",
+        "2026-12-19"
+       ],
+       "start": "09:30",
+       "end": "12:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Together Time",
+       "dates": [
+        "2026-12-12",
+        "2026-12-19"
+       ],
+       "start": "13:00",
+       "end": "15:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      }
+     ]
+    },
+    {
+     "loc_id": 13661,
+     "name": "CICS EarlyON, 2330 Midland Ave",
+     "note": "Spots limited to 12 adults and 12 children, first come first served.",
+     "sessions": [
+      {
+       "title": "Family Together",
+       "dates": [
+        "2026-12-07",
+        "2026-12-14",
+        "2026-12-21"
+       ],
+       "start": "09:30",
+       "end": "11:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Family Together",
+       "dates": [
+        "2026-12-01",
+        "2026-12-08",
+        "2026-12-15",
+        "2026-12-22"
+       ],
+       "start": "09:30",
+       "end": "12:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Open Door",
+       "dates": [
+        "2026-12-02",
+        "2026-12-07",
+        "2026-12-09",
+        "2026-12-14",
+        "2026-12-16",
+        "2026-12-21",
+        "2026-12-23"
+       ],
+       "start": "14:00",
+       "end": "16:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Tots Corner",
+       "dates": [
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-23"
+       ],
+       "start": "09:30",
+       "end": "12:00",
+       "ages": [
+        12,
+        36
+       ],
+       "age_label": "12–36 months"
+      },
+      {
+       "title": "Fun with Babies",
+       "dates": [
+        "2026-12-03",
+        "2026-12-10",
+        "2026-12-17",
+        "2026-12-24"
+       ],
+       "start": "10:00",
+       "end": "12:00",
+       "ages": [
+        0,
+        12
+       ],
+       "age_label": "0–12 months"
+      }
+     ]
+    },
+    {
+     "loc_id": 13663,
+     "name": "Warden Woods EarlyON, 74 Firvalley Crt",
+     "sessions": [
+      {
+       "title": "Family Time",
+       "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+       ],
+       "start": "10:00",
+       "end": "13:00",
+       "except": [
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-31"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "agency": "George Hull Centre for Children and Families",
+   "calendar_page": "https://georgehullcentre.ca/our-services/prevention-early-intervention/earlyon-child-and-family-centre/",
+   "source": "https://georgehullcentre.ca/wp-content/uploads/2026/12/Dec-2026-Program-Calendar.pdf",
+   "read_on": "2026-12-07",
+   "from": "2026-12-01",
+   "to": "2026-12-24",
+   "closed": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+   ],
+   "left_out": [
+    "Dad's and Kids, Sat 8:00-11:30, Ronson: the description page says registration required.",
+    "Bob Rumball Deaf and Hard of Hearing Program, Wed 9:30-12:00, Ronson: a partner program for deaf and hard of hearing children; the PDF's text layer carries a 'Please contact us to register' line next to its description, so it is unclear whether it is a plain drop-in."
+   ],
+   "centres": [
+    {
+     "loc_id": 13980,
+     "name": "Ronson, 200 Ronson Dr, Suite 102",
+     "sessions": [
+      {
+       "title": "Family Drop-In",
+       "days": [
+        "Mon",
+        "Wed"
+       ],
+       "start": "08:00",
+       "end": "15:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Birth to 6 years"
+      },
+      {
+       "title": "Family Drop-In",
+       "days": [
+        "Tue"
+       ],
+       "start": "08:00",
+       "end": "11:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Birth to 6 years"
+      },
+      {
+       "title": "Family Drop-In (light dinner provided)",
+       "days": [
+        "Tue"
+       ],
+       "start": "15:00",
+       "end": "18:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Birth to 6 years"
+      },
+      {
+       "title": "Sensory Play",
+       "days": [
+        "Thu"
+       ],
+       "start": "08:00",
+       "end": "11:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Birth to 6 years"
+      },
+      {
+       "title": "The Growth Space: A Drop-in Program for Black Families",
+       "dates": [
+        "2026-12-03",
+        "2026-12-10",
+        "2026-12-17"
+       ],
+       "start": "15:30",
+       "end": "18:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Baby's World",
+       "days": [
+        "Fri"
+       ],
+       "start": "08:00",
+       "end": "15:30",
+       "ages": [
+        0,
+        18
+       ],
+       "age_label": "Birth to 18 months",
+       "babies": true
+      },
+      {
+       "title": "Family Drop-In",
+       "days": [
+        "Sat"
+       ],
+       "start": "11:30",
+       "end": "14:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Birth to 6 years"
+      }
+     ]
+    },
+    {
+     "loc_id": 12506,
+     "name": "Highfield Junior School, 85 Mount Olive Dr, Entrance 2, Room 104",
+     "sessions": [
+      {
+       "title": "Family Drop-In",
+       "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+       ],
+       "start": "08:30",
+       "end": "11:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Birth to 6 years"
+      },
+      {
+       "title": "Family Drop-In",
+       "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Fri"
+       ],
+       "start": "13:00",
+       "end": "15:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Birth to 6 years"
+      }
+     ]
+    },
+    {
+     "loc_id": 14529,
+     "name": "Westway United Church, 8 Templar Dr (side entrance, basement)",
+     "sessions": [
+      {
+       "title": "123 Let's Move! (indoor movement)",
+       "days": [
+        "Mon",
+        "Fri"
+       ],
+       "start": "08:00",
+       "end": "11:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Birth to 6 years"
+      },
+      {
+       "title": "123 Let's Move! (indoor movement)",
+       "days": [
+        "Mon",
+        "Fri"
+       ],
+       "start": "13:00",
+       "end": "15:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Birth to 6 years"
+      },
+      {
+       "title": "Learning and Growing Together for Black Families Drop-In",
+       "days": [
+        "Sat"
+       ],
+       "start": "11:30",
+       "end": "14:30"
+      }
+     ]
+    },
+    {
+     "loc_id": 14189,
+     "name": "Fellowship Church, 800 Burnhamthorpe Rd (main floor)",
+     "sessions": [
+      {
+       "title": "Family Drop-In",
+       "days": [
+        "Mon",
+        "Thu"
+       ],
+       "start": "09:00",
+       "end": "11:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Birth to 6 years"
+      }
+     ]
+    },
+    {
+     "loc_id": 13652,
+     "name": "Scarlett, 1025 Scarlett Rd",
+     "note": "Call (647) 335-2673 to be let in.",
+     "sessions": [
+      {
+       "title": "Family Drop-In",
+       "days": [
+        "Thu",
+        "Fri"
+       ],
+       "start": "08:30",
+       "end": "11:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Birth to 6 years"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "agency": "Cliffcrest Community Centre",
+   "calendar_page": "https://heartbeatz.ca/programmes-services/earlyon-child-family-centre-calendar/",
+   "source": "https://heartbeatz.ca/wp-content/uploads/2026/11/DecemberWeekly-01.png (and -02 to -05)",
+   "read_on": "2026-12-07",
+   "from": "2026-12-01",
+   "to": "2026-12-30",
+   "closed": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-28",
+    "2026-12-31"
+   ],
+   "left_out": [
+    "Christmas/Holiday party Tue Dec 15, 10-12 and 1-3: in-person registration required by Dec 8; the regular Tuesday drop-in is left out that day because the calendar does not make clear it still runs",
+    "Timed activities inside the drop-in with a start time only (no end time): Coach Kamshuka Wellness Workshop (Tue Dec 1 and Dec 8, 11:00); Workout with Coach Junior (Tue Dec 8, 10:00; Wed Dec 16, 11:00 'Universal workout'); Men's program (Wed Dec 16, 10:00); Edify Dance workshop (Wed Dec 9, 10:00); Cooking Session with Chef Chioma (Thu Dec 10, 10:30); Nurse Bridget visit, Toronto Public Health (Fri Dec 11, 10:00); Zumbini / Sign, Sing and Play (Thu Dec 3 and Dec 17, 12:00)",
+    "Lime N Play Christmas party + Kente Claus Photobooth, Thu Dec 17, 3:30-6: not said whether drop-in or sign-up",
+    "Circle Time (10:30 daily, 2 pm Mondays) and Read-a-Book-Get-a-Book (Tuesdays): part of the drop-in, no end times",
+    "Fitness & Gym flyer and snack schedule on the same page: not sessions"
+   ],
+   "centres": [
+    {
+     "loc_id": 6819,
+     "name": "Heartbeatz, 14 Centre St",
+     "sessions": [
+      {
+       "title": "Family Drop In",
+       "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Fri"
+       ],
+       "start": "09:00",
+       "end": "15:30",
+       "except": [
+        "2026-12-15",
+        "2026-12-25",
+        "2026-12-28"
+       ]
+      },
+      {
+       "title": "Black Joy (drop-in for Black children and families)",
+       "dates": [
+        "2026-12-03",
+        "2026-12-10",
+        "2026-12-17"
+       ],
+       "start": "09:00",
+       "end": "15:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "agency": "More Than Child's Play",
+   "calendar_page": "https://www.morethanchildsplay.org/",
+   "source": "https://static.wixstatic.com/media/b6a00b_0f9e32f08e424f45a1bdf5d15db9a2ba~mv2.jpg",
+   "read_on": "2026-12-07",
+   "from": "2026-12-01",
+   "to": "2026-12-18",
+   "closed": [
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+   ],
+   "left_out": [
+    "Dance classes with Sumera, Tuesdays 10-10:45: not said whether drop-in, and no room given",
+    "Parol-Making Workshop, Wed Dec 9, 10-12: not said whether drop-in or sign-up (it falls inside the Family Drop in hours)",
+    "Winter Potluck, Fri Dec 11: no time given",
+    "Holiday Lunch, Tue Dec 15, 10:30-12:30 in the gym: RSVP with staff",
+    "Tue Dec 15 morning: no gym program; nothing else stated for 9:30-12"
+   ],
+   "centres": [
+    {
+     "loc_id": 6246,
+     "name": "220 Cowan Ave (Masaryk-Cowan Community Centre)",
+     "sessions": [
+      {
+       "title": "Family Drop in",
+       "days": [
+        "Mon",
+        "Wed"
+       ],
+       "start": "09:30",
+       "end": "15:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Gym Program",
+       "days": [
+        "Tue"
+       ],
+       "start": "09:30",
+       "end": "11:45",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-15"
+       ]
+      },
+      {
+       "title": "Gym Program",
+       "days": [
+        "Thu"
+       ],
+       "start": "09:30",
+       "end": "11:45",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Family Drop in",
+       "days": [
+        "Tue",
+        "Thu"
+       ],
+       "start": "12:00",
+       "end": "15:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Family Drop in",
+       "dates": [
+        "2026-12-04",
+        "2026-12-11"
+       ],
+       "start": "09:30",
+       "end": "14:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Family Drop in (last day, early close)",
+       "dates": [
+        "2026-12-18"
+       ],
+       "start": "09:30",
+       "end": "12:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "agency": "Abiona Centre for Infant & Early Mental Health",
+   "calendar_page": "https://www.abionacentre.ca/earlyon_child_and_family_centre/",
+   "source": "https://www.abionacentre.ca/wp-content/uploads/2026/12/EarlyON-December-Calendar-2026-2nd-revision.pdf",
+   "read_on": "2026-12-07",
+   "from": "2026-12-01",
+   "to": "2026-12-31",
+   "closed": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-28"
+   ],
+   "left_out": [
+    "Pre-registered: Community Cooking (ages 3-6) Thu Dec 3, 17, 31; Food for Thought Thu Dec 24; Young Parents Breakfast Club Mon-Fri 7:30-9:00; Baby Love group",
+    "Extras inside drop-ins, not separate sessions: Infant Massage Dec 11 at 3pm, Public Health Nurse visits Dec 12 and 18, Pictures with Santa Dec 14 at 10:30, Family Yoga Dec 18 at 11, Singing Bowls Circle Dec 23 at 10:30"
+   ],
+   "centres": [
+    {
+     "loc_id": 12549,
+     "name": "1102 Broadview Ave",
+     "sessions": [
+      {
+       "title": "Morning Drop-In",
+       "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+       ],
+       "start": "09:00",
+       "end": "12:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-10",
+        "2026-12-25",
+        "2026-12-28"
+       ]
+      },
+      {
+       "title": "Holiday Lunch",
+       "dates": [
+        "2026-12-10"
+       ],
+       "start": "10:00",
+       "end": "14:00"
+      },
+      {
+       "title": "Infant and Toddler Time",
+       "days": [
+        "Mon",
+        "Fri"
+       ],
+       "start": "13:00",
+       "end": "16:00",
+       "ages": [
+        0,
+        18
+       ],
+       "age_label": "0–18 months",
+       "except": [
+        "2026-12-25",
+        "2026-12-28"
+       ]
+      },
+      {
+       "title": "Afternoon Drop-In",
+       "days": [
+        "Tue"
+       ],
+       "start": "13:00",
+       "end": "16:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Baking Club",
+       "days": [
+        "Wed"
+       ],
+       "start": "13:00",
+       "end": "16:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Afternoon Drop-In",
+       "dates": [
+        "2026-12-03",
+        "2026-12-17"
+       ],
+       "start": "14:00",
+       "end": "15:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Afternoon Drop-In",
+       "dates": [
+        "2026-12-24",
+        "2026-12-31"
+       ],
+       "start": "13:00",
+       "end": "14:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Saturday Drop-In",
+       "days": [
+        "Sat"
+       ],
+       "start": "09:00",
+       "end": "12:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-26"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "agency": "Child Development Institute",
+   "calendar_page": "https://childdevelop.ca/early-years-child-care-services/earlyon-centres/earlyon-calendars/",
+   "source": "https://drive.google.com/file/d/1UekX2_XTAF5Kslaq6BfgcaMMDcKhzbVx/view",
+   "read_on": "2026-12-07",
+   "from": "2026-12-01",
+   "to": "2026-12-31",
+   "closed": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+   ],
+   "left_out": [
+    "Nothing registered or virtual on this calendar. Page 2 lists other agencies' nearby EarlyON programs (Annette St. Library, Indian Road Cres. PS, Gooch-Lambton): not this agency's, not copied."
+   ],
+   "centres": [
+    {
+     "loc_id": 12557,
+     "name": "Parkdale-High Park EarlyON, 2918 Dundas St W",
+     "sessions": [
+      {
+       "title": "Connecting with Families",
+       "days": [
+        "Mon",
+        "Thu",
+        "Fri"
+       ],
+       "start": "08:45",
+       "end": "12:15",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31"
+       ]
+      },
+      {
+       "title": "Connecting with Babies",
+       "days": [
+        "Mon",
+        "Fri"
+       ],
+       "start": "13:15",
+       "end": "16:15",
+       "ages": [
+        0,
+        12
+       ],
+       "age_label": "0–12 months",
+       "except": [
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31"
+       ]
+      },
+      {
+       "title": "Connecting with Families",
+       "days": [
+        "Tue"
+       ],
+       "start": "08:45",
+       "end": "16:15",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31"
+       ]
+      },
+      {
+       "title": "Connecting with Families",
+       "dates": [
+        "2026-12-02",
+        "2026-12-16"
+       ],
+       "start": "13:15",
+       "end": "18:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Holiday Party",
+       "dates": [
+        "2026-12-09"
+       ],
+       "start": "13:15",
+       "end": "17:00"
+      },
+      {
+       "title": "Connecting with Families",
+       "dates": [
+        "2026-12-23"
+       ],
+       "start": "10:15",
+       "end": "18:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Rainbow Friends (2SLGBTQ+ families only)",
+       "days": [
+        "Thu"
+       ],
+       "start": "13:15",
+       "end": "16:15",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31"
+       ]
+      },
+      {
+       "title": "Connecting with Families",
+       "dates": [
+        "2026-12-05",
+        "2026-12-19"
+       ],
+       "start": "08:45",
+       "end": "11:45",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Connecting with Families",
+       "dates": [
+        "2026-12-05",
+        "2026-12-19"
+       ],
+       "start": "13:15",
+       "end": "16:15",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "agency": "Creating Together",
+   "calendar_page": "https://creatingtogetherparkdale.com/calendar",
+   "source": "https://creatingtogetherparkdale.com/wp-content/uploads/December-2026_page-0001.jpg",
+   "read_on": "2026-12-07",
+   "from": "2026-12-01",
+   "to": "2026-12-31",
+   "closed": [
+    "2026-12-12",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+   ],
+   "left_out": [
+    "Annual Holiday Party Wed Dec 16: registered families only",
+    "Monday 'Extended Hours' parent talks 2:30-5:00 on Dec 7 (Co-Regulation with Emotion) and Dec 14 (Stress in Parents/Caregivers, with Public Health Nurse): the header says Monday ends at 2:30 and extended hours are Tue-Thu, so the time is unclear",
+    "Daily themes inside the drop-in (Literacy Tuesday 10:00-10:30, STEAM Wednesdays, crafts) are not separate sessions"
+   ],
+   "centres": [
+    {
+     "loc_id": 6897,
+     "name": "1342 Queen St W",
+     "sessions": [
+      {
+       "title": "Drop-in",
+       "days": [
+        "Mon"
+       ],
+       "start": "09:00",
+       "end": "14:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Drop-in (extended hours)",
+       "days": [
+        "Tue",
+        "Wed",
+        "Thu"
+       ],
+       "start": "09:00",
+       "end": "17:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Drop-in",
+       "days": [
+        "Fri"
+       ],
+       "start": "09:00",
+       "end": "13:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Saturday Drop-in",
+       "dates": [
+        "2026-12-05"
+       ],
+       "start": "10:00",
+       "end": "14:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "agency": "The Bob Rumball Canadian Centre of Excellence for The Deaf",
+   "calendar_page": "https://www.bobrumball.org/youth-family-services/earlyon-child-and-family-centre/",
+   "source": "https://www.bobrumball.org/wp-content/uploads/2026/12/Dec-2026-Calendar.png (posted at https://www.bobrumball.org/rumball-earlyon-december-calendar-2/, linked from the home page)",
+   "read_on": "2026-12-07",
+   "from": "2026-12-01",
+   "to": "2026-12-24",
+   "closed": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+   ],
+   "left_out": [
+    "Registered One-on-One Resource Time, Tue-Fri 12:00-1:00 (registered)",
+    "Online ASL Practice Drop-In, Tue 1:00-2:00 (online; on the web page text only)",
+    "Music and Movement, Thu 3 and 10 Dec 10:00, children 0-18m (registered)",
+    "All Family Holiday Fun Day, Thu 17 Dec 10am, and Deaf and Hard of Hearing Family Holiday Party, Sat 12 Dec 1-4pm (registration required)",
+    "West End Mobile DHOH Program, Wed 9:30-12:00 at 200 Ronson Dr Suite 102, and North York Mobile DHOH Program, Fri 9:00-11:00 at 540 Finch Ave W (places not in the city list for this agency)",
+    "Saturday Drop-In 9:00-12:00 for Deaf and Hard of Hearing children, CODAs, GODAs and children who use ASL (in person, but not open to all families)"
+   ],
+   "centres": [
+    {
+     "loc_id": 11942,
+     "name": "2395 Bayview Ave",
+     "sessions": [
+      {
+       "title": "Morning Drop-In",
+       "days": [
+        "Tue",
+        "Wed",
+        "Fri"
+       ],
+       "start": "09:00",
+       "end": "12:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Active Afternoon Drop-In",
+       "days": [
+        "Thu"
+       ],
+       "start": "15:00",
+       "end": "17:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "agency": "Ryerson University Early Learning Centre",
+   "calendar_page": "https://www.torontomu.ca/gerrard-resource-centre/EarlyON-ChildAndFamilyPrograms/",
+   "source": "https://canva.link/kzl705rs02os3f9 ('December 2026 Calendar of Events', a Canva page)",
+   "read_on": "2026-12-07",
+   "from": "2026-12-01",
+   "to": "2026-12-23",
+   "closed": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+   ],
+   "left_out": [
+    "Virtual programming (separate page; online)",
+    "TPH Visit, Thu 10 Dec (a visitor during Infant Time, not a separate session)"
+   ],
+   "centres": [
+    {
+     "loc_id": 13409,
+     "name": "TMU EarlyON, 43 Gerrard St E",
+     "note": "Indoor programs: Kerr Hall West room 167, enter at 379 Victoria St. Outdoor drop-ins: Early Learning Centre playground.",
+     "sessions": [
+      {
+       "title": "Drop-In",
+       "dates": [
+        "2026-12-07",
+        "2026-12-14",
+        "2026-12-21"
+       ],
+       "start": "10:00",
+       "end": "12:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Creative Artists",
+       "dates": [
+        "2026-12-07",
+        "2026-12-14",
+        "2026-12-21"
+       ],
+       "start": "14:00",
+       "end": "17:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Language & Literacy",
+       "dates": [
+        "2026-12-01",
+        "2026-12-22"
+       ],
+       "start": "09:00",
+       "end": "12:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Science & Discovery",
+       "dates": [
+        "2026-12-08",
+        "2026-12-15"
+       ],
+       "start": "09:00",
+       "end": "12:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Baking Club",
+       "dates": [
+        "2026-12-01",
+        "2026-12-08",
+        "2026-12-15",
+        "2026-12-22"
+       ],
+       "start": "14:15",
+       "end": "16:15",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Drop-In",
+       "dates": [
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-16",
+        "2026-12-23"
+       ],
+       "start": "09:00",
+       "end": "11:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Afternoon Drop-In",
+       "dates": [
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-16"
+       ],
+       "start": "14:15",
+       "end": "18:15",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Infant Time",
+       "dates": [
+        "2026-12-03",
+        "2026-12-10",
+        "2026-12-17"
+       ],
+       "start": "09:00",
+       "end": "12:00",
+       "age_label": "Infants",
+       "babies": true
+      },
+      {
+       "title": "Outdoor Drop-In (ELC Playground)",
+       "dates": [
+        "2026-12-03",
+        "2026-12-10",
+        "2026-12-17"
+       ],
+       "start": "13:30",
+       "end": "15:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Outdoor Drop-In (ELC Playground)",
+       "dates": [
+        "2026-12-04",
+        "2026-12-11",
+        "2026-12-18"
+       ],
+       "start": "11:30",
+       "end": "13:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Outdoor Drop-In (ELC Playground)",
+       "dates": [
+        "2026-12-05",
+        "2026-12-12",
+        "2026-12-19"
+       ],
+       "start": "10:00",
+       "end": "13:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "agency": "Central Eglinton Community Centre",
+   "calendar_page": "https://yongeeglintoncc.com/early-on-0-to-6/",
+   "source": "https://yongeeglintoncc.com/wp-content/uploads/2026/11/December-2026.pdf",
+   "read_on": "2026-12-07",
+   "from": "2026-12-01",
+   "to": "2026-12-23",
+   "closed": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+   ],
+   "left_out": [
+    "1-on-1 Consults with an EarlyON RECE (registration required; virtual or in person)",
+    "FoodShare, Toronto Public Health and Toronto Public Library visits and the Holiday Celebration (they happen inside the regular drop-ins, not separate sessions)"
+   ],
+   "centres": [
+    {
+     "loc_id": 7428,
+     "name": "160 Eglinton Ave E",
+     "sessions": [
+      {
+       "title": "EarlyON Baby Drop In",
+       "days": [
+        "Mon",
+        "Wed"
+       ],
+       "start": "10:00",
+       "end": "13:00",
+       "ages": [
+        0,
+        18
+       ],
+       "age_label": "0–18 months"
+      },
+      {
+       "title": "Small Hands, Big Skills!",
+       "days": [
+        "Mon"
+       ],
+       "start": "14:30",
+       "end": "16:00",
+       "ages": [
+        18,
+        48
+       ],
+       "age_label": "18 months–4 years"
+      },
+      {
+       "title": "EarlyON Family Drop In",
+       "days": [
+        "Tue",
+        "Thu"
+       ],
+       "start": "09:30",
+       "end": "15:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "EarlyON Family Drop In",
+       "days": [
+        "Wed"
+       ],
+       "start": "14:00",
+       "end": "17:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "EarlyON Family Drop In",
+       "days": [
+        "Fri"
+       ],
+       "start": "09:30",
+       "end": "13:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "EarlyON Family Drop In",
+       "days": [
+        "Sat"
+       ],
+       "start": "10:15",
+       "end": "13:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "agency": "Canadian Mothercraft Society",
+   "calendar_page": "https://mothercraft.ca/earlyon-child-family-centres/",
+   "source": "https://mothercraft.ca/wp-content/uploads/2026/12/Mothercraft-EarlyON-December-Calendar-2026.pdf",
+   "read_on": "2026-12-07",
+   "from": "2026-12-01",
+   "to": "2026-12-31",
+   "closed": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+   ],
+   "note": "Free KeyON membership account required to attend.",
+   "left_out": [
+    "Tuesday Virtual Adult Workshop Series (Dec 8 Toddler Food Basics, Dec 15 Transitioning to Childcare, Dec 22 One-on-One Check-in): virtual, registration on KeyON",
+    "BBN – Strong Start Early Parenting Program, Thu 10:00-12:00, 0-18 months: a parenting program, not marked drop-in (last day Dec 17)",
+    "Thu 24 Dec afternoon Family Drop-in at the main site: centre closes at 12:30 that day"
+   ],
+   "centres": [
+    {
+     "loc_id": 13688,
+     "name": "Main site, 32 Heath St W",
+     "sessions": [
+      {
+       "title": "Family Drop-in",
+       "days": [
+        "Mon"
+       ],
+       "start": "09:30",
+       "end": "12:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "All ages (0–6)"
+      },
+      {
+       "title": "Parent-Bambins French Program",
+       "days": [
+        "Mon"
+       ],
+       "start": "09:30",
+       "end": "12:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "All ages (0–6)"
+      },
+      {
+       "title": "Family Drop-in",
+       "days": [
+        "Mon"
+       ],
+       "start": "14:30",
+       "end": "17:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "All ages (0–6)"
+      },
+      {
+       "title": "Baby Drop-in",
+       "days": [
+        "Tue"
+       ],
+       "start": "09:30",
+       "end": "13:00",
+       "ages": [
+        0,
+        18
+       ],
+       "age_label": "0–18 months"
+      },
+      {
+       "title": "Preschool Drop-in",
+       "days": [
+        "Tue",
+        "Wed"
+       ],
+       "start": "09:30",
+       "end": "12:30",
+       "ages": [
+        19,
+        72
+       ],
+       "age_label": "19 months – 6 years"
+      },
+      {
+       "title": "Family Drop-in",
+       "days": [
+        "Tue"
+       ],
+       "start": "14:30",
+       "end": "16:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "All ages (0–6)"
+      },
+      {
+       "title": "Baby Drop-in",
+       "days": [
+        "Wed"
+       ],
+       "start": "09:30",
+       "end": "14:00",
+       "ages": [
+        0,
+        18
+       ],
+       "age_label": "0–18 months"
+      },
+      {
+       "title": "Wednesday Family Drop-in",
+       "days": [
+        "Wed"
+       ],
+       "start": "14:30",
+       "end": "18:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "All ages (0–6)"
+      },
+      {
+       "title": "Family Drop-in",
+       "days": [
+        "Thu"
+       ],
+       "start": "09:30",
+       "end": "12:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "All ages (0–6)"
+      },
+      {
+       "title": "Family Drop-in",
+       "days": [
+        "Thu"
+       ],
+       "start": "14:30",
+       "end": "16:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "All ages (0–6)",
+       "except": [
+        "2026-12-24"
+       ]
+      },
+      {
+       "title": "Family Drop-in",
+       "days": [
+        "Fri"
+       ],
+       "start": "09:00",
+       "end": "12:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "All ages (0–6)"
+      },
+      {
+       "title": "Spanish Program",
+       "days": [
+        "Fri"
+       ],
+       "start": "09:00",
+       "end": "12:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "All ages (0–6)"
+      },
+      {
+       "title": "Indoor Family Time",
+       "days": [
+        "Sat"
+       ],
+       "start": "09:30",
+       "end": "12:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "All ages (0–6)"
+      }
+     ]
+    },
+    {
+     "loc_id": 13429,
+     "name": "Mothercraft West, 646 St Clair Ave W",
+     "note": "Last day of drop-ins this year is Fri 18 Dec.",
+     "sessions": [
+      {
+       "title": "Drop-in at Mothercraft West",
+       "days": [
+        "Tue"
+       ],
+       "start": "09:30",
+       "end": "12:30",
+       "ages": [
+        0,
+        24
+       ],
+       "age_label": "0–24 months",
+       "except": [
+        "2026-12-22"
+       ]
+      },
+      {
+       "title": "Drop-in at Mothercraft West",
+       "days": [
+        "Tue"
+       ],
+       "start": "14:30",
+       "end": "16:30",
+       "ages": [
+        0,
+        24
+       ],
+       "age_label": "0–24 months",
+       "except": [
+        "2026-12-22"
+       ]
+      },
+      {
+       "title": "Drop-in at Mothercraft West",
+       "days": [
+        "Thu"
+       ],
+       "start": "09:30",
+       "end": "12:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "All ages (0–6)",
+       "except": [
+        "2026-12-24"
+       ]
+      },
+      {
+       "title": "Drop-in at Mothercraft West",
+       "days": [
+        "Thu"
+       ],
+       "start": "14:30",
+       "end": "16:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "All ages (0–6)",
+       "except": [
+        "2026-12-24"
+       ]
+      },
+      {
+       "title": "Family Drop-in at Mothercraft West",
+       "days": [
+        "Fri"
+       ],
+       "start": "09:00",
+       "end": "12:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "All ages (0–6)"
+      }
+     ]
+    },
+    {
+     "loc_id": 13402,
+     "name": "Oakwood Village Library, 341 Oakwood Ave",
+     "note": "Last day here is Mon 14 Dec (library renovation in 2027).",
+     "sessions": [
+      {
+       "title": "Drop-in at Oakwood Library",
+       "dates": [
+        "2026-12-07",
+        "2026-12-14"
+       ],
+       "start": "10:30",
+       "end": "12:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "All ages (0–6)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "agency": "Scarborough Centre for Healthy Communities",
+   "calendar_page": "https://schcontario.ca/programs/community-support-services/early-on-child-family-centre/",
+   "source": "https://schcontario.ca/wp-content/uploads/2026/09/26FALL_OCTNOVDEC_EON_SCHEDULE-FINAL-COPY-1.pdf",
+   "read_on": "2026-12-07",
+   "from": "2026-12-01",
+   "to": "2026-12-31",
+   "closed": [
+    "2026-12-25",
+    "2026-12-28"
+   ],
+   "left_out": [
+    "*RPP Reading Partnership Program (Thu 4:30-6:30): registered and off-site at Willow Park Junior PS",
+    "Drop-in 1 on 1 Counselling (Tue 1:00-4:30): counselling for parents, not a play session",
+    "Every Child Belongs: Meet & Greet (Mon Dec 7, 10:30-12:30): the calendar does not say whether it is drop-in",
+    "TPH Nurse Visit: Routines (Fri Dec 11, 10:30-12:00): marked (P), which is not in the legend",
+    "TPH Nurse Visit: Child Safety (Mon Dec 21): calendar says 11:30-1:00, the flyer page says 11:30-12:30",
+    "Strides Toronto: Storytelling (Mon Dec 14, 11:30-12:30): no in-person/virtual marker",
+    "*HEWS Healthy Eating Wellness Series: on hold"
+   ],
+   "centres": [
+    {
+     "loc_id": 6273,
+     "name": "4110 Lawrence Ave E",
+     "sessions": [
+      {
+       "title": "Drop-In",
+       "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu"
+       ],
+       "start": "09:30",
+       "end": "15:30",
+       "except": [
+        "2026-12-28",
+        "2026-12-30"
+       ],
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Drop-In",
+       "dates": [
+        "2026-12-30"
+       ],
+       "start": "09:30",
+       "end": "14:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Drop-In",
+       "days": [
+        "Fri"
+       ],
+       "start": "09:30",
+       "end": "12:00",
+       "except": [
+        "2026-12-25"
+       ],
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Infant Zone",
+       "days": [
+        "Wed"
+       ],
+       "start": "10:30",
+       "end": "12:30",
+       "age_label": "Infants",
+       "babies": true
+      },
+      {
+       "title": "UMOJA Social",
+       "dates": [
+        "2026-12-07",
+        "2026-12-14",
+        "2026-12-21"
+       ],
+       "start": "15:30",
+       "end": "17:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Family Fun Night",
+       "dates": [
+        "2026-12-04",
+        "2026-12-11"
+       ],
+       "start": "16:00",
+       "end": "18:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Family Fun Night: Holiday Dinner",
+       "dates": [
+        "2026-12-18"
+       ],
+       "start": "16:00",
+       "end": "19:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "agency": "South Riverdale Child-parent Centre",
+   "calendar_page": "https://srcpc.org/our-calendar",
+   "source": "https://images.squarespace-cdn.com/content/v1/5588ba98e4b0d4f1a8c72a70/c5a60e1e-61ae-4c07-82f6-aff42d455eb6/December+Calendar+%281%29.png",
+   "read_on": "2026-12-07",
+   "from": "2026-12-01",
+   "to": "2026-12-31",
+   "closed": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+   ],
+   "left_out": [
+    "Wednesdays (Dec 2 Holiday Craft Workshop 10am and Beyond the Holiday Overwhelm 1pm; Dec 9 Fun with Music Together Jingle Jams 10am): pre-registration required",
+    "Instagram Live Circle Time (Tue Dec 1 and 8, 11:00am): online",
+    "TPH Nurse Visit (Dec 3), QS Library Circle (Dec 4), Holiday Potluck (Dec 11): no times given; they fall on drop-in days"
+   ],
+   "centres": [
+    {
+     "loc_id": 6264,
+     "name": "765 Queen St E",
+     "sessions": [
+      {
+       "title": "Drop In Program",
+       "dates": [
+        "2026-12-07"
+       ],
+       "start": "09:00",
+       "end": "13:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Drop In Program",
+       "dates": [
+        "2026-12-01",
+        "2026-12-08"
+       ],
+       "start": "15:30",
+       "end": "17:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Drop In Baby Program",
+       "dates": [
+        "2026-12-03",
+        "2026-12-10"
+       ],
+       "start": "09:00",
+       "end": "13:30",
+       "ages": [
+        0,
+        18
+       ],
+       "age_label": "0–18 months"
+      },
+      {
+       "title": "Drop In Program",
+       "dates": [
+        "2026-12-04",
+        "2026-12-11"
+       ],
+       "start": "09:00",
+       "end": "13:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Drop In Program",
+       "dates": [
+        "2026-12-05",
+        "2026-12-12"
+       ],
+       "start": "09:30",
+       "end": "12:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "agency": "The 519 Church St. Community Centre",
+   "calendar_page": "https://www.the519.org/programs/early-on-child-and-family-centre/",
+   "source": "https://www.the519.org/programs/early-on-child-and-family-centre/",
+   "read_on": "2026-12-07",
+   "from": "2026-12-08",
+   "to": "2026-12-31",
+   "closed": [
+    "2026-12-19",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+   ],
+   "left_out": [
+    "Glitterbug 2SLGBTQ+ EarlyON Mobile Program at The 519 (Saturdays 10-1:30): 'Registration required' appears under it and it is unclear whether that covers the 519 session",
+    "Glitterbug at West Neighbourhood House (Fridays): another agency's centre",
+    "One-on-one with EarlyON: by appointment only"
+   ],
+   "centres": [
+    {
+     "loc_id": 7427,
+     "name": "519 Church St",
+     "sessions": [
+      {
+       "title": "EarlyON Drop-in",
+       "days": [
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+       ],
+       "start": "10:00",
+       "end": "13:30",
+       "except": [
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31"
+       ],
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Every Baby Counts",
+       "days": [
+        "Thu"
+       ],
+       "start": "13:30",
+       "end": "16:00",
+       "ages": [
+        0,
+        18
+       ],
+       "age_label": "0–18 months",
+       "except": [
+        "2026-12-24",
+        "2026-12-31"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "agency": "The Toronto Child-parent Development Centre",
+   "calendar_page": "https://childrensstorefront.com/",
+   "source": "https://calendar.google.com/calendar/ical/childrensstorefront.com_ovt2823rbv4ala3o8adt7vqh78%40group.calendar.google.com/public/basic.ics",
+   "read_on": "2026-12-07",
+   "from": "2026-12-01",
+   "to": "2026-12-31",
+   "closed": [
+    "2026-12-07",
+    "2026-12-14",
+    "2026-12-21",
+    "2026-12-28",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+   ],
+   "left_out": [
+    "Potluck Family Brunch (Sun Dec 13, 10:00-1:00): no place given and not said to be drop-in",
+    "Q & A with Anita from Toronto Public Health (Thu Dec 10, 10:00-12:00): a talk during the drop-in, not a separate play session",
+    "Lunch entries: a meal for sale, not a program"
+   ],
+   "centres": [
+    {
+     "loc_id": 6242,
+     "name": "The Children's Storefront, 826 Bloor St W",
+     "sessions": [
+      {
+       "title": "Drop-in play",
+       "days": [
+        "Tue",
+        "Wed",
+        "Thu"
+       ],
+       "start": "09:00",
+       "end": "17:00",
+       "except": [
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31"
+       ],
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Drop-in play",
+       "days": [
+        "Fri"
+       ],
+       "start": "09:00",
+       "end": "14:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–5",
+       "except": [
+        "2026-12-25"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "agency": "Native Child and Family Services of Toronto",
+   "calendar_page": "https://nativechild.org/early-years/earlyon-centre/",
+   "source": "https://nativechild.org/early-years/earlyon-centre/ (four December 2026 calendar pictures: Reuploaded-30C-December-Program-Calendar.jpg, MACFC-December-2026.png, SCFLC-Decemebr-EarlyON-Calendar-1-or-2.png, EO-Calendar-Dec-2026.png, plus their description pages)",
+   "read_on": "2026-12-07",
+   "from": "2026-12-01",
+   "to": "2026-12-31",
+   "closed": [
+    "2026-12-25",
+    "2026-12-28"
+   ],
+   "left_out": [
+    "30 College: Winter Solstice (Wed Dec 9, 11-2) and Winterlicious Stroll and Chat (Dec 23 and 30, 10-3): registration required",
+    "30 College: Movies in PJs (Dec 24 and 31, 10-1): held at a Cineplex cinema, not at the centre; the calendar does not say which cinema",
+    "Malvern: On the Lands (Mon 9:30-12): off-site outings (Children's Book Bank Dec 7, John Tabor Park Dec 14, Toronto Zoo Dec 21), weather permitting",
+    "Malvern: Kinoomooshig (Teach Us) (Tue 12:30-2:30): application required",
+    "Malvern: Culture Night (Wed 5:30-7:30): the calendar does not say drop-in and the city lists that slot as registered",
+    "Scarborough (Galloway): Culture Night (Tue 5:30-7:30) and Growing Together (Wed 5:30-7:30): 'see flyer for details', flyer not posted; Growing Together is in local parks",
+    "Scarborough (Galloway): Winter Solstice (Wed Dec 9, 11-4): registered families only; Triple P for Baby: registered; Dibaajimonwin Roots & Stories: off-site, no day or time on the grid",
+    "Mount Dennis: Culture Night (Thu 4:30-6:30): registration required",
+    "Mount Dennis: Ballet (Tue 4:00-4:45, last day Dec 8): for First Nations, Inuit and Metis children ages 4-6 only, and the calendar does not say whether it is drop-in"
+   ],
+   "centres": [
+    {
+     "loc_id": 13709,
+     "name": "30 College St",
+     "note": "Regular programs are closed December 1–22, 25 and 28; December has special programming only.",
+     "sessions": [
+      {
+       "title": "Holiday Crafts Drop-In",
+       "dates": [
+        "2026-12-29"
+       ],
+       "start": "10:00",
+       "end": "14:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      }
+     ]
+    },
+    {
+     "loc_id": 13909,
+     "name": "Malvern Aboriginal Child and Family Centre, 31 Tapscott Rd",
+     "sessions": [
+      {
+       "title": "Little Artists",
+       "days": [
+        "Mon"
+       ],
+       "start": "15:00",
+       "end": "16:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-28"
+       ]
+      },
+      {
+       "title": "Binoojii Fun (cultural Stay, Play and Learn)",
+       "days": [
+        "Tue"
+       ],
+       "start": "09:30",
+       "end": "12:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Stay, Play and Learn",
+       "days": [
+        "Tue"
+       ],
+       "start": "15:30",
+       "end": "17:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "ABCs & 123s",
+       "days": [
+        "Wed"
+       ],
+       "start": "09:30",
+       "end": "12:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Baby and Toddler Time",
+       "days": [
+        "Thu"
+       ],
+       "start": "09:30",
+       "end": "12:00",
+       "ages": [
+        0,
+        30
+       ],
+       "age_label": "0–30 months"
+      },
+      {
+       "title": "Stay, Play and Learn",
+       "days": [
+        "Thu"
+       ],
+       "start": "15:30",
+       "end": "17:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Reading with Kokum",
+       "days": [
+        "Fri"
+       ],
+       "start": "09:30",
+       "end": "12:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-25"
+       ]
+      },
+      {
+       "title": "Imagination Time",
+       "days": [
+        "Fri"
+       ],
+       "start": "14:30",
+       "end": "16:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-25"
+       ]
+      }
+     ]
+    },
+    {
+     "loc_id": 13882,
+     "name": "Mount Dennis Aboriginal Child and Family Centre, 1290 Weston Rd",
+     "sessions": [
+      {
+       "title": "Biindigen (Welcome) daily drop-in",
+       "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+       ],
+       "start": "09:00",
+       "end": "12:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-25",
+        "2026-12-28"
+       ]
+      },
+      {
+       "title": "Little Language Keepers",
+       "days": [
+        "Mon"
+       ],
+       "start": "09:15",
+       "end": "10:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-28"
+       ]
+      },
+      {
+       "title": "On the Land: Sacred Fire Circle",
+       "days": [
+        "Tue"
+       ],
+       "start": "10:15",
+       "end": "11:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Pre-Learning Fun",
+       "days": [
+        "Wed"
+       ],
+       "start": "09:15",
+       "end": "10:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "For the Love of Reading",
+       "days": [
+        "Thu"
+       ],
+       "start": "09:00",
+       "end": "12:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Creative Exploration",
+       "days": [
+        "Fri"
+       ],
+       "start": "10:30",
+       "end": "11:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-18",
+        "2026-12-25"
+       ]
+      },
+      {
+       "title": "Workshop with Marcella (cooking)",
+       "dates": [
+        "2026-12-18"
+       ],
+       "start": "10:30",
+       "end": "11:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Year End Party",
+       "dates": [
+        "2026-12-11"
+       ],
+       "start": "10:00",
+       "end": "12:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Cookie Making",
+       "dates": [
+        "2026-12-05"
+       ],
+       "start": "09:00",
+       "end": "12:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      }
+     ]
+    },
+    {
+     "loc_id": 7418,
+     "name": "Scarborough Child and Family Life Centre, 156 Galloway Rd",
+     "sessions": [
+      {
+       "title": "Super S.T.E.M. Drop-In",
+       "days": [
+        "Mon"
+       ],
+       "start": "10:00",
+       "end": "12:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-28"
+       ]
+      },
+      {
+       "title": "Child Development Drop-In",
+       "days": [
+        "Mon"
+       ],
+       "start": "13:00",
+       "end": "17:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-28"
+       ]
+      },
+      {
+       "title": "Creative Kids Drop-In",
+       "days": [
+        "Tue"
+       ],
+       "start": "09:30",
+       "end": "12:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Free Play Drop-In",
+       "days": [
+        "Tue"
+       ],
+       "start": "13:00",
+       "end": "17:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Creative Kids Drop-In",
+       "days": [
+        "Wed"
+       ],
+       "start": "09:30",
+       "end": "14:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-09"
+       ]
+      },
+      {
+       "title": "Music & Movement Drop-In",
+       "days": [
+        "Thu"
+       ],
+       "start": "09:30",
+       "end": "12:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "School Readiness Drop-In",
+       "days": [
+        "Thu"
+       ],
+       "start": "13:00",
+       "end": "17:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Cultural Drop-In",
+       "days": [
+        "Fri"
+       ],
+       "start": "09:30",
+       "end": "11:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-25"
+       ]
+      },
+      {
+       "title": "Family Fun: PJ & Movie",
+       "dates": [
+        "2026-12-05"
+       ],
+       "start": "10:00",
+       "end": "12:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "agency": "Family Day Care Services",
+   "calendar_page": "https://familydaycare.com/programs/earlyon-centre-support-families/",
+   "source": "https://familydaycare.com/wp-content/uploads/DVPWF_EPS_FP-December-2026-Programs-Calendar.pdf and https://familydaycare.com/wp-content/uploads/December-2026-Calendar.pdf",
+   "read_on": "2026-12-07",
+   "from": "2026-12-01",
+   "to": "2026-12-31",
+   "closed": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-28"
+   ],
+   "left_out": [
+    "Registration required (Eventbrite): Festive Fun for Everyone (Parkway Forest Wed Dec 2-16, Ernest PS and Flemingdon Park Thu Dec 3-17, 9-11:30); Baby Songs and Rhymes (Ernest PS, Tue Dec 1-15, 1:30-4)",
+    "Universal Newborn Hearing Screening (Parkway Forest, Thu): by appointment",
+    "Prenatal Program (Scarborough Centre, Tue 10-11:30): for expecting parents, call to ask about eligibility",
+    "Outdoor programs at other addresses: Let's Get Outdoors at Parkway Forest Park, 80 Parkway Forest Dr (Thu Dec 3-17, 9:30-11:30) and at Old Sheppard Park, 101 Old Sheppard Ave (Wed Dec 2-16, 1:30-3:30); Let's Get Active & Explore at Cedar Brook Park, 91 Eastpark Blvd (Wed Dec 2-16, 1-3). All drop-in, ages 0-6, but not at a centre in the city list",
+    "Question-and-answer visits by partners (Toronto Public Health nurse, WoodGreen, SickKids, TNO, Nutrition, Speech and Language Pathologist, Literacy Specialist, Settlement Counsellor): not play sessions",
+    "Ernest PS and Flemingdon Park are closed Saturdays (the calendar points families to Parkway Forest)"
+   ],
+   "centres": [
+    {
+     "loc_id": 13700,
+     "name": "Don Valley East Parkway Forest, 121 Parkway Forest Dr",
+     "sessions": [
+      {
+       "title": "Family Time",
+       "dates": [
+        "2026-12-07",
+        "2026-12-14"
+       ],
+       "start": "09:00",
+       "end": "11:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Family Time",
+       "dates": [
+        "2026-12-07",
+        "2026-12-14"
+       ],
+       "start": "13:30",
+       "end": "16:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Better Beginnings Infant Program (with Lumenus)",
+       "dates": [
+        "2026-12-01",
+        "2026-12-08"
+       ],
+       "start": "09:30",
+       "end": "11:30",
+       "ages": [
+        0,
+        12
+       ],
+       "age_label": "0–12 months"
+      },
+      {
+       "title": "Baby Time",
+       "dates": [
+        "2026-12-01",
+        "2026-12-08",
+        "2026-12-15"
+       ],
+       "start": "13:00",
+       "end": "15:30",
+       "ages": [
+        0,
+        18
+       ],
+       "age_label": "0–18 months"
+      },
+      {
+       "title": "Family Time",
+       "dates": [
+        "2026-12-01",
+        "2026-12-08",
+        "2026-12-15"
+       ],
+       "start": "17:30",
+       "end": "19:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Family Time",
+       "dates": [
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-16"
+       ],
+       "start": "13:30",
+       "end": "16:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Open Door",
+       "dates": [
+        "2026-12-03",
+        "2026-12-10",
+        "2026-12-17"
+       ],
+       "start": "13:30",
+       "end": "15:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Family Time",
+       "dates": [
+        "2026-12-04",
+        "2026-12-11"
+       ],
+       "start": "09:00",
+       "end": "11:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Open Door",
+       "dates": [
+        "2026-12-04",
+        "2026-12-11"
+       ],
+       "start": "11:00",
+       "end": "13:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Family Seasonal Celebration",
+       "dates": [
+        "2026-12-18"
+       ],
+       "start": "09:00",
+       "end": "13:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Family Time",
+       "dates": [
+        "2026-12-05",
+        "2026-12-12",
+        "2026-12-19"
+       ],
+       "start": "09:00",
+       "end": "11:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Open Door",
+       "dates": [
+        "2026-12-05",
+        "2026-12-12",
+        "2026-12-19"
+       ],
+       "start": "11:30",
+       "end": "15:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Family Time (holiday hours)",
+       "dates": [
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31"
+       ],
+       "start": "08:30",
+       "end": "11:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Open Door (holiday hours)",
+       "dates": [
+        "2026-12-21",
+        "2026-12-23",
+        "2026-12-30"
+       ],
+       "start": "11:00",
+       "end": "13:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Open Door (holiday hours)",
+       "dates": [
+        "2026-12-22",
+        "2026-12-29"
+       ],
+       "start": "11:00",
+       "end": "13:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Open Door (holiday hours)",
+       "dates": [
+        "2026-12-24",
+        "2026-12-31"
+       ],
+       "start": "11:00",
+       "end": "12:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      }
+     ]
+    },
+    {
+     "loc_id": 14578,
+     "name": "Ernest Public School, 150 Cherokee Blvd",
+     "sessions": [
+      {
+       "title": "Family Time",
+       "dates": [
+        "2026-12-07",
+        "2026-12-14"
+       ],
+       "start": "09:00",
+       "end": "11:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Family Time",
+       "dates": [
+        "2026-12-07",
+        "2026-12-14"
+       ],
+       "start": "13:30",
+       "end": "15:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Family Time",
+       "dates": [
+        "2026-12-01",
+        "2026-12-08",
+        "2026-12-15"
+       ],
+       "start": "09:00",
+       "end": "11:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Open Door",
+       "dates": [
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-16"
+       ],
+       "start": "09:00",
+       "end": "11:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Family Time",
+       "dates": [
+        "2026-12-03",
+        "2026-12-10",
+        "2026-12-17"
+       ],
+       "start": "13:30",
+       "end": "15:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Family Time",
+       "dates": [
+        "2026-12-04",
+        "2026-12-18"
+       ],
+       "start": "09:00",
+       "end": "12:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Family Seasonal Celebration",
+       "dates": [
+        "2026-12-11"
+       ],
+       "start": "09:00",
+       "end": "12:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Family Time (holiday hours)",
+       "dates": [
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-29",
+        "2026-12-30"
+       ],
+       "start": "08:30",
+       "end": "11:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Open Door (holiday hours)",
+       "dates": [
+        "2026-12-21",
+        "2026-12-24"
+       ],
+       "start": "11:00",
+       "end": "13:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Open Door (holiday hours)",
+       "dates": [
+        "2026-12-22",
+        "2026-12-29"
+       ],
+       "start": "11:00",
+       "end": "13:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Open Door (holiday hours)",
+       "dates": [
+        "2026-12-23",
+        "2026-12-30"
+       ],
+       "start": "11:00",
+       "end": "12:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      }
+     ]
+    },
+    {
+     "loc_id": 13704,
+     "name": "Flemingdon Park, 150 Grenoble Dr",
+     "sessions": [
+      {
+       "title": "Family Time",
+       "dates": [
+        "2026-12-07",
+        "2026-12-14"
+       ],
+       "start": "09:00",
+       "end": "11:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Family Time",
+       "dates": [
+        "2026-12-07",
+        "2026-12-14"
+       ],
+       "start": "13:30",
+       "end": "15:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Let's Get Outdoors (in the playground)",
+       "dates": [
+        "2026-12-01",
+        "2026-12-08",
+        "2026-12-15"
+       ],
+       "start": "09:30",
+       "end": "11:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Open Door",
+       "dates": [
+        "2026-12-01",
+        "2026-12-08",
+        "2026-12-15"
+       ],
+       "start": "13:30",
+       "end": "16:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Family Time",
+       "dates": [
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-16"
+       ],
+       "start": "09:00",
+       "end": "11:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Family Time",
+       "dates": [
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-16"
+       ],
+       "start": "13:30",
+       "end": "15:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Family Time",
+       "dates": [
+        "2026-12-03",
+        "2026-12-10",
+        "2026-12-17"
+       ],
+       "start": "13:30",
+       "end": "16:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Family Seasonal Celebration",
+       "dates": [
+        "2026-12-04"
+       ],
+       "start": "09:00",
+       "end": "12:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Family Time",
+       "dates": [
+        "2026-12-11",
+        "2026-12-18"
+       ],
+       "start": "09:00",
+       "end": "12:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Family Time (holiday hours)",
+       "dates": [
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31"
+       ],
+       "start": "08:30",
+       "end": "11:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Open Door (holiday hours)",
+       "dates": [
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-29",
+        "2026-12-30"
+       ],
+       "start": "11:00",
+       "end": "13:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Open Door (holiday hours)",
+       "dates": [
+        "2026-12-24",
+        "2026-12-31"
+       ],
+       "start": "11:00",
+       "end": "13:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      }
+     ]
+    },
+    {
+     "loc_id": 13701,
+     "name": "Scarborough Centre, 3478 Lawrence Ave E",
+     "sessions": [
+      {
+       "title": "Family Time",
+       "dates": [
+        "2026-12-07",
+        "2026-12-14"
+       ],
+       "start": "09:00",
+       "end": "11:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Family Time",
+       "dates": [
+        "2026-12-07",
+        "2026-12-14"
+       ],
+       "start": "13:00",
+       "end": "15:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Open Door",
+       "dates": [
+        "2026-12-07",
+        "2026-12-14"
+       ],
+       "start": "15:00",
+       "end": "16:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Baby Time",
+       "dates": [
+        "2026-12-01",
+        "2026-12-08",
+        "2026-12-15"
+       ],
+       "start": "12:30",
+       "end": "15:00",
+       "ages": [
+        0,
+        18
+       ],
+       "age_label": "0–18 months"
+      },
+      {
+       "title": "Open Door",
+       "dates": [
+        "2026-12-01",
+        "2026-12-08",
+        "2026-12-15"
+       ],
+       "start": "15:00",
+       "end": "16:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Family Time",
+       "dates": [
+        "2026-12-01",
+        "2026-12-08",
+        "2026-12-15"
+       ],
+       "start": "16:30",
+       "end": "19:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Toddler Time",
+       "dates": [
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-16"
+       ],
+       "start": "09:00",
+       "end": "11:30",
+       "ages": [
+        18,
+        36
+       ],
+       "age_label": "18–36 months"
+      },
+      {
+       "title": "Open Door",
+       "dates": [
+        "2026-12-02",
+        "2026-12-09",
+        "2026-12-16"
+       ],
+       "start": "15:00",
+       "end": "16:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Preschool Time",
+       "dates": [
+        "2026-12-03",
+        "2026-12-10",
+        "2026-12-17"
+       ],
+       "start": "09:00",
+       "end": "11:30",
+       "ages": [
+        36,
+        72
+       ],
+       "age_label": "3–6 years"
+      },
+      {
+       "title": "Family Time",
+       "dates": [
+        "2026-12-03",
+        "2026-12-10",
+        "2026-12-17"
+       ],
+       "start": "13:00",
+       "end": "15:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Open Door",
+       "dates": [
+        "2026-12-03",
+        "2026-12-10",
+        "2026-12-17"
+       ],
+       "start": "15:00",
+       "end": "16:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Family Time",
+       "dates": [
+        "2026-12-04",
+        "2026-12-11",
+        "2026-12-18"
+       ],
+       "start": "09:00",
+       "end": "12:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Open Door",
+       "dates": [
+        "2026-12-04",
+        "2026-12-11",
+        "2026-12-18"
+       ],
+       "start": "12:30",
+       "end": "15:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Family Time",
+       "dates": [
+        "2026-12-05",
+        "2026-12-12",
+        "2026-12-19"
+       ],
+       "start": "09:00",
+       "end": "12:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Open Door",
+       "dates": [
+        "2026-12-05",
+        "2026-12-12",
+        "2026-12-19"
+       ],
+       "start": "12:30",
+       "end": "15:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Family Time (holiday schedule)",
+       "dates": [
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31"
+       ],
+       "start": "09:00",
+       "end": "12:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Open Door (holiday schedule)",
+       "dates": [
+        "2026-12-21",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-30",
+        "2026-12-31"
+       ],
+       "start": "12:30",
+       "end": "15:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Open Door (holiday schedule)",
+       "dates": [
+        "2026-12-22",
+        "2026-12-29"
+       ],
+       "start": "12:30",
+       "end": "15:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "agency": "Agincourt Community Services Association",
+   "calendar_page": "https://acsa.ca/access-family-supports",
+   "source": "https://acsa.ca/s/Child-Family-Fall-Calendar-2026-11-x-85-in-12.pdf (ACSA Child & Family Programs, September-December 2026)",
+   "read_on": "2026-12-07",
+   "from": "2026-12-01",
+   "to": "2026-12-31",
+   "closed": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+   ],
+   "left_out": [
+    "Growing Healthy Together Postnatal Program (0-18 months), Fri 10:00-11:00 at Dorset Park Hub, Nov 20-Dec 18: a partner program (Strides Toronto); the calendar does not say drop-in",
+    "4139 Sheppard, Tuesday morning: 'No Program'"
+   ],
+   "centres": [
+    {
+     "loc_id": 13958,
+     "name": "SCBC, 3223 Kennedy Rd",
+     "sessions": [
+      {
+       "title": "Active Fun",
+       "days": [
+        "Mon"
+       ],
+       "start": "09:00",
+       "end": "11:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-28"
+       ]
+      },
+      {
+       "title": "Me Time (free play)",
+       "days": [
+        "Mon"
+       ],
+       "start": "11:30",
+       "end": "13:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-28"
+       ]
+      },
+      {
+       "title": "Together Time",
+       "days": [
+        "Mon"
+       ],
+       "start": "13:30",
+       "end": "15:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-28"
+       ]
+      },
+      {
+       "title": "Story Circle",
+       "days": [
+        "Tue"
+       ],
+       "start": "09:00",
+       "end": "11:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-29"
+       ]
+      },
+      {
+       "title": "Me Time (free play)",
+       "days": [
+        "Tue"
+       ],
+       "start": "11:30",
+       "end": "13:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-29"
+       ]
+      },
+      {
+       "title": "Creative Art",
+       "days": [
+        "Tue"
+       ],
+       "start": "13:30",
+       "end": "15:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-29"
+       ]
+      },
+      {
+       "title": "Math Play",
+       "days": [
+        "Wed"
+       ],
+       "start": "09:00",
+       "end": "11:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-30"
+       ]
+      },
+      {
+       "title": "Me Time (free play)",
+       "days": [
+        "Wed"
+       ],
+       "start": "11:30",
+       "end": "13:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-30"
+       ]
+      },
+      {
+       "title": "ABC Fun",
+       "days": [
+        "Wed"
+       ],
+       "start": "13:30",
+       "end": "15:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-30"
+       ]
+      },
+      {
+       "title": "Family Time (siblings welcome)",
+       "days": [
+        "Wed"
+       ],
+       "start": "15:30",
+       "end": "17:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-30"
+       ]
+      },
+      {
+       "title": "Together Time (Chinese)",
+       "days": [
+        "Thu"
+       ],
+       "start": "09:00",
+       "end": "11:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-24",
+        "2026-12-31"
+       ]
+      },
+      {
+       "title": "Me Time (free play)",
+       "days": [
+        "Thu"
+       ],
+       "start": "11:30",
+       "end": "13:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-24",
+        "2026-12-31"
+       ]
+      },
+      {
+       "title": "Nature Detectives (indoor/outdoor)",
+       "days": [
+        "Thu"
+       ],
+       "start": "13:30",
+       "end": "15:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-24",
+        "2026-12-31"
+       ]
+      },
+      {
+       "title": "Toddler Time",
+       "days": [
+        "Fri"
+       ],
+       "start": "09:00",
+       "end": "11:30",
+       "age_label": "Toddlers",
+       "except": [
+        "2026-12-25"
+       ]
+      },
+      {
+       "title": "Active Fun",
+       "days": [
+        "Sat"
+       ],
+       "start": "09:00",
+       "end": "11:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-26"
+       ]
+      }
+     ]
+    },
+    {
+     "loc_id": 13960,
+     "name": "4139 Sheppard Ave E",
+     "sessions": [
+      {
+       "title": "Toddler Time",
+       "days": [
+        "Mon"
+       ],
+       "start": "09:00",
+       "end": "11:30",
+       "age_label": "Toddlers",
+       "except": [
+        "2026-12-28"
+       ]
+      },
+      {
+       "title": "Me Time (free play)",
+       "days": [
+        "Mon"
+       ],
+       "start": "14:30",
+       "end": "15:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-28"
+       ]
+      },
+      {
+       "title": "Creative Learning",
+       "days": [
+        "Mon"
+       ],
+       "start": "15:30",
+       "end": "17:30",
+       "ages": [
+        36,
+        72
+       ],
+       "age_label": "3–6 years",
+       "except": [
+        "2026-12-28"
+       ]
+      },
+      {
+       "title": "Nature Detectives (indoor/outdoor)",
+       "days": [
+        "Wed"
+       ],
+       "start": "09:00",
+       "end": "11:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-30"
+       ]
+      },
+      {
+       "title": "Math Play",
+       "days": [
+        "Thu"
+       ],
+       "start": "09:00",
+       "end": "11:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-24",
+        "2026-12-31"
+       ]
+      },
+      {
+       "title": "Tiny Tunes",
+       "days": [
+        "Fri"
+       ],
+       "start": "09:00",
+       "end": "11:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-25"
+       ]
+      }
+     ]
+    },
+    {
+     "loc_id": 14192,
+     "name": "Goldhawk Park Recreation Room, Alton Towers Circle",
+     "sessions": [
+      {
+       "title": "Shapes Hunt",
+       "days": [
+        "Tue"
+       ],
+       "start": "09:00",
+       "end": "11:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-29"
+       ]
+      },
+      {
+       "title": "Creative Learning",
+       "days": [
+        "Tue"
+       ],
+       "start": "15:30",
+       "end": "17:30",
+       "ages": [
+        36,
+        72
+       ],
+       "age_label": "3–6 years",
+       "except": [
+        "2026-12-29"
+       ]
+      },
+      {
+       "title": "Toddler Time",
+       "days": [
+        "Thu"
+       ],
+       "start": "09:00",
+       "end": "11:30",
+       "age_label": "Toddlers",
+       "except": [
+        "2026-12-24",
+        "2026-12-31"
+       ]
+      },
+      {
+       "title": "Colour Pop",
+       "days": [
+        "Fri"
+       ],
+       "start": "09:00",
+       "end": "11:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-25"
+       ]
+      }
+     ]
+    },
+    {
+     "loc_id": 13374,
+     "name": "Dorset Park Hub, 1911 Kennedy Rd",
+     "sessions": [
+      {
+       "title": "Together Time",
+       "days": [
+        "Tue"
+       ],
+       "start": "13:30",
+       "end": "15:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-29"
+       ]
+      },
+      {
+       "title": "Toddler Time",
+       "days": [
+        "Wed"
+       ],
+       "start": "09:00",
+       "end": "11:30",
+       "age_label": "Toddlers",
+       "except": [
+        "2026-12-30"
+       ]
+      },
+      {
+       "title": "Colour Pop",
+       "days": [
+        "Wed"
+       ],
+       "start": "13:30",
+       "end": "15:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-30"
+       ]
+      },
+      {
+       "title": "Creative Art",
+       "days": [
+        "Thu"
+       ],
+       "start": "13:30",
+       "end": "15:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6",
+       "except": [
+        "2026-12-24",
+        "2026-12-31"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "agency": "West Neighbourhood House O/a St. Christopher House",
+   "calendar_page": "https://www.westnh.org/earlyon-program/",
+   "source": "https://www.westnh.org/wp-content/uploads/2023/07/December-2026-1033.png and https://www.westnh.org/wp-content/uploads/2023/07/December-2026-248.png",
+   "read_on": "2026-12-07",
+   "from": "2026-12-01",
+   "to": "2026-12-31",
+   "closed": [
+    "2026-12-02",
+    "2026-12-25"
+   ],
+   "left_out": [
+    "1033 King, Fri 18 Dec 9:00-1:00: not clear whether Glitterbug or anything else runs that morning (no Glitterbug logo in the box)",
+    "248 Ossington, Wed 16 Dec 'Holiday Celebration Potluck': no time given, and no Baby Time label that day",
+    "Daily activity names (crafts, themes) are not copied; only the session types and hours"
+   ],
+   "centres": [
+    {
+     "loc_id": 14380,
+     "name": "1033 King St W",
+     "sessions": [
+      {
+       "title": "Family Drop-In",
+       "dates": [
+        "2026-12-01",
+        "2026-12-03",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
+       ],
+       "start": "09:00",
+       "end": "12:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Glitterbug (2SLGBTQ+ families)",
+       "dates": [
+        "2026-12-04",
+        "2026-12-11"
+       ],
+       "start": "09:00",
+       "end": "13:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Baby Time",
+       "dates": [
+        "2026-12-04",
+        "2026-12-11",
+        "2026-12-18"
+       ],
+       "start": "13:30",
+       "end": "16:00",
+       "ages": [
+        0,
+        18
+       ],
+       "age_label": "0–18 months"
+      },
+      {
+       "title": "Family Drop-In",
+       "dates": [
+        "2026-12-05",
+        "2026-12-12",
+        "2026-12-19"
+       ],
+       "start": "09:30",
+       "end": "12:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      }
+     ]
+    },
+    {
+     "loc_id": 7426,
+     "name": "248 Ossington Ave",
+     "sessions": [
+      {
+       "title": "Family Drop-In",
+       "dates": [
+        "2026-12-01",
+        "2026-12-03",
+        "2026-12-08",
+        "2026-12-10",
+        "2026-12-15",
+        "2026-12-17",
+        "2026-12-29",
+        "2026-12-31"
+       ],
+       "start": "09:00",
+       "end": "13:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Indoor Playground",
+       "dates": [
+        "2026-12-04",
+        "2026-12-09",
+        "2026-12-11",
+        "2026-12-18",
+        "2026-12-30"
+       ],
+       "start": "09:00",
+       "end": "13:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Baby Time",
+       "dates": [
+        "2026-12-09",
+        "2026-12-30"
+       ],
+       "start": "09:00",
+       "end": "13:00",
+       "ages": [
+        0,
+        18
+       ],
+       "age_label": "0–18 months"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "agency": "East End Child/parent Development Centre of Metro Toronto",
+   "calendar_page": "https://eastendchildrenscentre.org/",
+   "source": "https://eastendchildrenscentre.org/wp-content/uploads/2026/11/Dec-calendar-image.jpg",
+   "read_on": "2026-12-07",
+   "from": "2026-12-01",
+   "to": "2026-12-31",
+   "closed": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+   ],
+   "left_out": [
+    "Public Health Nurse visit to Baby Time (date TBA) and to Terry Fox on 11 Dec, lactation consultant visit 15 Dec: visits inside the regular sessions, no separate time given",
+    "Thursday outdoor unstructured play 3:30-4:00 (on the Kimbourne web page only, not on the December calendar)",
+    "Kimbourne Park United Church Christmas Marketplace, Sat 5 Dec 10:30-3: a church event, not an EarlyON session"
+   ],
+   "centres": [
+    {
+     "loc_id": 6217,
+     "name": "Kimbourne, 200 Wolverleigh Blvd",
+     "sessions": [
+      {
+       "title": "Morning drop-in",
+       "days": [
+        "Tue",
+        "Wed",
+        "Thu"
+       ],
+       "start": "09:00",
+       "end": "12:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–5"
+      },
+      {
+       "title": "Saturday drop-in",
+       "dates": [
+        "2026-12-12",
+        "2026-12-19"
+       ],
+       "start": "09:00",
+       "end": "13:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–5"
+      },
+      {
+       "title": "Baby Time",
+       "days": [
+        "Tue"
+       ],
+       "start": "12:30",
+       "end": "15:30",
+       "ages": [
+        0,
+        15
+       ],
+       "age_label": "15 months and younger",
+       "babies": true
+      },
+      {
+       "title": "Baby Time",
+       "days": [
+        "Thu"
+       ],
+       "start": "13:30",
+       "end": "15:30",
+       "ages": [
+        0,
+        15
+       ],
+       "age_label": "15 months and younger",
+       "babies": true
+      },
+      {
+       "title": "Thursday Evening Program (light meal)",
+       "days": [
+        "Thu"
+       ],
+       "start": "16:00",
+       "end": "18:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–5"
+      }
+     ]
+    },
+    {
+     "loc_id": 6218,
+     "name": "Terry Fox, 2 Gledhill Ave",
+     "sessions": [
+      {
+       "title": "Morning drop-in",
+       "days": [
+        "Mon",
+        "Fri"
+       ],
+       "start": "08:45",
+       "end": "12:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–5",
+       "except": [
+        "2026-12-21"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "agency": "River Oak Parent-child Centre Inc.",
+   "calendar_page": "https://prdropin.ca/",
+   "source": "'December 2026 Gerrard Calendar.pdf' in the agency's public folder https://drive.google.com/drive/folders/1WrVexdEkcpSZOPawlP1Jn0zu30AJOLir (file https://drive.google.com/file/d/100G67v3MftaN9ST1BWIzVmjzf7y6vl_j/view)",
+   "read_on": "2026-12-07",
+   "from": "2026-12-01",
+   "to": "2026-12-31",
+   "closed": [
+    "2026-12-18",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+   ],
+   "left_out": [
+    "Baby & Me Yoga, Tue 2:30-3:00 (1 and 8 Dec): marked 'Register program'",
+    "Off Site Program to Fire Station, Thu 3 Dec 10:00-12:00: not at the centre, meeting place not given",
+    "Reading Club (age 3 and up), Wed 2 Dec 3:30-4:30: last one of the year, already past; resumes 13 Jan 2027",
+    "Nutrition Workshop 'Healthy Lunches and Snacks for Children 2 to 6 Years, part 1', Wed 9 Dec 10:00-10:30: a talk inside the drop-in, not a separate session",
+    "St. Lawrence site: only a standing flyer (Wed-Fri 9-3), no December calendar or holiday dates"
+   ],
+   "centres": [
+    {
+     "loc_id": 6258,
+     "name": "Gerrard, 1117 Gerrard St E",
+     "sessions": [
+      {
+       "title": "In-person drop-in",
+       "dates": [
+        "2026-12-02",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-09",
+        "2026-12-11",
+        "2026-12-14"
+       ],
+       "start": "09:00",
+       "end": "13:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "In-person drop-in",
+       "dates": [
+        "2026-12-01",
+        "2026-12-08",
+        "2026-12-10"
+       ],
+       "start": "09:00",
+       "end": "14:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "In-person drop-in (Saturday)",
+       "dates": [
+        "2026-12-05",
+        "2026-12-12"
+       ],
+       "start": "09:00",
+       "end": "12:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "In-person drop-in (short day)",
+       "dates": [
+        "2026-12-15"
+       ],
+       "start": "09:00",
+       "end": "12:00",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "In-person drop-in (short day)",
+       "dates": [
+        "2026-12-16"
+       ],
+       "start": "09:00",
+       "end": "12:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      },
+      {
+       "title": "Christmas Celebration",
+       "dates": [
+        "2026-12-17"
+       ],
+       "start": "09:00",
+       "end": "12:30",
+       "ages": [
+        0,
+        72
+       ],
+       "age_label": "Ages 0–6"
+      }
+     ]
+    },
+    {
+     "loc_id": 10379,
+     "name": "St. Lawrence, 173 Front St E",
+     "sessions": [],
+     "why_empty": "No December calendar is posted for St. Lawrence. The agency's standing flyer and website say Wednesdays to Fridays 9 a.m.-3 p.m. (the city lists Tue, Thu, Sat), but give no December or holiday dates."
     }
    ]
   }

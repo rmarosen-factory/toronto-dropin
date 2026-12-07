@@ -71,18 +71,55 @@ first days of the new one.
    out.
 5. Look at a few cards in the test copy, then ask before publishing.
 
-## Where things stand (19 November 2026)
+## Where things stand (7 December 2026)
 
-Read: Toronto District School Board (75 centres, a standing timetable, all
-ages), SickKids, Regent Park CHC, Macaulay Centres for Children,
-College-Montrose Children's Place (with St. Alban's Club), Malvern Family
-Resource Centre (a September to December flyer; nearly everything needs
-sign-up), East Scarborough Boys and Girls Club (with its three library
-programs). That is 110 of the 212 centres in the app.
+Read for December 2026: 31 agencies, which gives 164 centres named sessions and
+ages (the city lists 232 EarlyON locations, 214 of them with drop-in hours).
 
-Could not be read: Toronto Catholic District School Board (19 centres). Its
-website shows a bot check to automated readers. A person has to open
-https://www.tcdsb.org/o/earlyyears/page/earlyon-program-overview and save the
-schedules.
+- Read before and refreshed: Toronto District School Board (75 centres, a
+  standing timetable, all ages, same file, good to 18 December), SickKids,
+  Regent Park CHC, Macaulay, College-Montrose (with St. Alban's Club; Cecil still showed November, so it keeps the city's hours), Malvern
+  (same September to December flyer; nearly everything needs sign-up), East
+  Scarborough Boys and Girls Club (with its three library programs).
+- Read for the first time: Jane/Finch, Braeburn, Davenport-Perth, West
+  Scarborough, George Hull, Native Child and Family Services, Agincourt (a
+  September to December timetable), Family Day Care Services, Mothercraft,
+  West Neighbourhood House, East End Children's Centre, River Oak / Parent
+  Resources (Gerrard only), Heartbeatz (Cliffcrest), More Than Child's Play,
+  Abiona, Child Development Institute, Creating Together, Rumball, TMU
+  (Ryerson), Yonge Eglinton (Central Eglinton), Scarborough Centre for Healthy
+  Communities (an October to December flyer), South Riverdale, The 519 (from
+  its program page), The Children's Storefront (from its public calendar feed).
 
-Not read yet: the other agencies in the city's list.
+Most agencies close for some or all of 19 December to 4 January. Where a
+calendar names the closed days they are in `closed`, so the app shows nothing
+on those days instead of the city's hours.
+
+Could not be read, and why (take one quick look each month):
+
+- Toronto Catholic District School Board (19 centres): its website shows a bot
+  check to automated readers. A person has to open
+  https://www.tcdsb.org/o/earlyyears/page/earlyon-program-overview and save the
+  schedules.
+- LAMP (9): its site says the EarlyON calendar is "coming online soon"; nothing
+  for 2026.
+- December not posted yet on 7 December: Delta (4, November still up), ENAGB
+  (3, "no programs available"), Applegrove (2, November), Scadding Court (1,
+  November), Syme-Woolner (1, September), Alexandra Park (1, a 2025 picture).
+- No calendar on the agency's own site (social media, a sign-in system, or
+  nothing): East York East Toronto Family Resources (3), TNO (3), Lumenus (2),
+  Birchmount Bluffs (1), Day Care Connection (1), Native Canadian Centre (1,
+  mobile program), Ojibiikaan (1, mobile program), Taibu (1).
+- Found but too unclear to use:
+  - Centre Francophone (3): https://centresonyva.com/ lists short activities
+    (often one hour), not the hours the centres are open, so using it would
+    make them look open far less than they are.
+  - East Toronto Family Community Centre / Eastview (2): posts one week at a
+    time and the pictures give no clock times.
+  - Access Alliance (1) and YWCA (1): only a seasonal guide or flyer with
+    standing hours that disagree sharply with the city's, and no holiday dates.
+
+Open questions for a person: Malvern's flyer says closed 7 and 8 December
+while its sign-up site offers sessions those days (the flyer was followed);
+St. Lawrence (River Oak) has only a standing Wed to Fri flyer, so it shows no
+sessions this month (the city's Tue/Thu/Sat hours look out of date).
